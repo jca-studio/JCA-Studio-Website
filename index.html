@@ -107,12 +107,48 @@
 .edition .ed-principles-grid h2{font:600 clamp(19px,1.9vw,25px)/1.18 var(--sans);letter-spacing:-.04em;margin:10px 0 9px}
 .edition .ed-principles-grid p{font-size:14px;line-height:1.65;color:var(--soft);margin:0}
 @media(max-width:620px){.edition .ed-principles-grid{grid-template-columns:1fr;gap:18px;padding-top:7px}.edition .ed-principles-grid>div{padding-top:13px}}
+
+/* Concept 03 — contemporary studio magazine, not newspaper */
+.edition{--ed-paper:#f9f8f5;--ed-ink:#25242b;--ed-rule:#ebe7e0;--burgundy:#b14c79;--blue:#4254d5;background:var(--ed-paper)}
+.edition .ed-mast{padding:19px 0;border-bottom:0}
+.edition .ed-nav{text-transform:none;letter-spacing:0;font-size:13px;font-weight:600;gap:27px}
+.edition .ed-intro{display:block;border:0;padding:clamp(45px,6.4vw,83px) 0 clamp(48px,6vw,75px);max-width:840px}
+.edition .ed-intro h1{font:500 clamp(30px,4.1vw,57px)/1.13 var(--sans);letter-spacing:-.058em;max-width:850px}
+.edition .ed-intro p{font:400 clamp(17px,1.55vw,21px)/1.5 var(--sans);color:#65616c;margin-top:23px}
+.edition .ed-section-head{border:0;padding:10px 0 18px}
+.edition .ed-label{text-transform:none;letter-spacing:0;font-size:14px;font-weight:700}
+.edition .ed-showcase{background:#f0eeea;border-radius:21px;padding:clamp(18px,3vw,37px);margin-bottom:40px}
+.edition .ed-showcase .ed-section-head{padding:0 0 19px}
+.edition .ed-showcase .ed-slide-image{border-radius:13px;aspect-ratio:1.5/1}
+.edition .ed-slide-copy h2{font-size:clamp(25px,2.8vw,39px);line-height:1.15}
+.edition .ed-showcase-dots{border:0;padding-bottom:0}
+.edition .ed-overline{text-transform:none;letter-spacing:0;color:#8e657c;font-weight:600}
+.edition .ed-project-name{text-transform:none;letter-spacing:0;font-size:13px}
+.edition .ed-following{padding:2px 0 40px}
+.edition .ed-following-head{margin-bottom:16px}
+.edition .ed-following-head h2{font-size:clamp(23px,2.6vw,32px);letter-spacing:-.035em}
+.edition .ed-card-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.edition .ed-card{display:grid;grid-template-columns:130px minmax(0,1fr);gap:0 17px;align-content:start;background:#fff;border:1px solid #ebe8e4;border-radius:14px;padding:13px;min-width:0}
+.edition .ed-card-image,.edition .ed-card--bot .ed-card-image{grid-row:1/5;aspect-ratio:1/1;border-radius:9px;align-self:stretch;max-height:155px}
+.edition .ed-card-head{margin:1px 0 5px;gap:9px;font-size:10px;letter-spacing:0;text-transform:none}
+.edition .ed-card h3{font-size:clamp(17px,1.45vw,21px);letter-spacing:-.025em;line-height:1.22;margin-bottom:7px}
+.edition .ed-card p{font-size:12px;line-height:1.45;margin:0 0 7px}
+.edition .ed-card-meta{font-size:11px;gap:8px 13px}
+.edition .ed-shelf{border-top:0;padding:19px 0 34px}
+.edition .ed-shelf p{font-size:clamp(15px,1.5vw,19px);font-weight:500}
+.edition .ed-contact{border-radius:18px;background:#25232f;padding:clamp(28px,4.4vw,54px);margin:8px 0 58px}
+.edition .ed-contact h2{font-size:clamp(31px,3.7vw,47px)}
+.edition .ed-contact .ed-label{text-transform:none;letter-spacing:0;font-size:13px}
+.edition .ed-contact-right p{font-size:15px}
+.edition .ed-footer{border-top:1px solid var(--ed-rule)}
+@media(max-width:1000px){.edition .ed-card-grid{grid-template-columns:1fr}.edition .ed-card{grid-template-columns:135px minmax(0,1fr)}}
+@media(max-width:620px){.edition .ed-intro{padding:37px 0 43px}.edition .ed-intro h1{font-size:clamp(30px,8vw,42px)}.edition .ed-nav{gap:15px;font-size:12px}.edition .ed-showcase{border-radius:16px;padding:17px}.edition .ed-card{grid-template-columns:99px minmax(0,1fr);gap:0 13px}.edition .ed-card-image,.edition .ed-card--bot .ed-card-image{max-height:125px}.edition .ed-card p{display:none}.edition .ed-card h3{font-size:17px}.edition .ed-card-head{font-size:9px}.edition .ed-shelf{align-items:flex-start}}
 </style>
 </head><body class="edition">
 <div class="wrap"><header class="ed-mast"><a class="ed-brand" href="/" aria-label="JCA Studio home"><svg viewBox="0 0 124 84" role="img" aria-label="JCA Studio" xmlns="http://www.w3.org/2000/svg"><text x="1" y="44" fill="currentColor" font-family="Arial,sans-serif" font-weight="600" font-size="45" letter-spacing="-3.2">JC</text><path d="M59 47 L75 7" stroke="currentColor" stroke-width="2.9"/><text x="78" y="44" fill="currentColor" font-family="Arial,sans-serif" font-weight="600" font-size="45">A</text><text x="62" y="68" text-anchor="middle" fill="currentColor" font-family="Arial,sans-serif" font-size="12" font-weight="700" letter-spacing="6">STUDIO</text></svg></a><nav class="ed-nav" aria-label="Main navigation"><a href="/journal/">Work</a><a href="/about/">About</a><a href="#contact">Contact</a></nav></header>
-<div class="ed-strip"><span>An independent creative &amp; AI studio</span><span>Ideas · Systems · Experiments</span></div>
+
 <main>
-<section class="ed-intro" aria-labelledby="ed-home-title"><div class="ed-intro-copy"><span class="ed-intro-kicker">The studio, in a sentence</span><h1 id="ed-home-title">A working collection of projects, experiments, and better ways of doing things.</h1><p>Some playful. Some practical. Built around real needs, real people, and the possibilities of new tools.</p></div><div class="ed-intro-mark" aria-hidden="true">JC/A<span>STUDIO</span></div></section>
+<section class="ed-intro" aria-labelledby="ed-home-title"><div class="ed-intro-copy"><h1 id="ed-home-title">A working collection of projects, experiments, and better ways of doing things.</h1><p>Some playful. Some practical. Built around real-world needs.</p></div></section>
 <section class="ed-showcase" aria-labelledby="ed-featured-title">
 <div class="ed-section-head"><span class="ed-label" id="ed-featured-title">Featured work</span><div class="ed-showcase-controls"><span class="ed-showcase-count" aria-live="polite">01 / 02</span><button class="ed-showcase-prev" type="button" aria-label="Previous featured project">←</button><button class="ed-showcase-next" type="button" aria-label="Next featured project">→</button></div></div>
 <div class="ed-showcase-window" aria-live="off">
@@ -120,12 +156,12 @@
 <article class="ed-slide" data-number="02" aria-label="Fitness and Accountability Challenge Bot featured project" hidden><a href="/journal/workout-challenge-bot/" class="ed-slide-image"><img src="/assets/chihuahua-workout-bot-website-art.webp" alt="Smiling Chihuahua mom with purple dumbbell beside a colorful chat interface" width="1402" height="1122" loading="lazy"></a><div class="ed-slide-copy"><span class="ed-overline">02 / Community + automation</span><div class="ed-project-name">Fitness &amp; Accountability Challenge Bot</div><h2><a href="/journal/workout-challenge-bot/">Building for My Toughest Users: My Mom Discord</a></h2><p>A bot built to help a very opinionated group set goals, check in, and compete as individuals or teams—right inside Discord.</p><div class="ed-card-meta"><a href="/journal/workout-challenge-bot/">Read the story</a><a href="/workout-challenge/">Try the bot</a></div></div></article>
 </div><div class="ed-showcase-dots" aria-label="Choose featured project"><button class="is-active" type="button" aria-label="Show Clarkos" aria-pressed="true"></button><button type="button" aria-label="Show Fitness and Accountability Challenge Bot" aria-pressed="false"></button></div>
 </section>
-<section class="ed-following" aria-labelledby="ed-latest-title"><div class="ed-following-head"><h2 id="ed-latest-title">Elsewhere in the studio<span class="dot">.</span></h2><p>Short reads, updates, and the work behind the work.</p></div>
+<section class="ed-following" aria-labelledby="ed-latest-title"><div class="ed-following-head"><h2 id="ed-latest-title">Elsewhere in the studio<span class="dot">.</span></h2><p>Stories, updates, and little things worth exploring.</p></div>
 <div class="ed-card-grid">
 <article class="ed-card ed-card--bot"><a class="ed-card-image" href="/journal/workout-challenge-bot/" aria-label="Read the Discord bot story"><img src="/assets/chihuahua-workout-bot-website-art.webp" alt="Smiling Chihuahua mom with purple dumbbell beside a chat and checklist illustration" width="1402" height="1122" loading="lazy"></a><div class="ed-card-head"><span>Build story / Automation</span><span>02</span></div><h3><a href="/journal/workout-challenge-bot/">An accountability bot, built with the group</a></h3><p><strong>Fitness &amp; Accountability Challenge Bot.</strong> A practical, playful Discord tool for weekly goals, check-ins, mini missions and team competition.</p><div class="ed-card-meta"><a href="/journal/workout-challenge-bot/">Read the build story</a><a href="/workout-challenge/">Try the bot</a></div></article>
 <article class="ed-card"><a class="ed-card-image" href="/journal/clarkos-release/" aria-label="Explore Clarkos public beta release"><img src="/assets/article1-christmas-approved.webp" alt="The handwritten Christmas tradition behind Clarkos" width="1671" height="941" loading="lazy"></a><div class="ed-card-head"><span>Field notes / From the build</span><span>03</span></div><h3><a href="/journal/clarkos-release/">From family tradition to playable beta</a></h3><p>Behind the screens: what it took to turn a familiar holiday ritual into something relatives could play together online.</p><div class="ed-card-meta"><a href="/journal/clarkos-release/">Read release notes</a><a href="/journal/christmas-game/">Explore Clarkos</a></div></article>
 </div></section>
-<section class="ed-principles" aria-labelledby="ed-principles-title"><div class="ed-section-head"><span class="ed-label" id="ed-principles-title">What guides the work</span><span class="ed-count">Three principles / One studio</span></div><div class="ed-principles-grid"><div><span class="ed-principles-num">01</span><h2>Build what people need.</h2><p>Start with a frustrating workflow. Make something useful. Put it in real hands and learn what needs to change.</p></div><div><span class="ed-principles-num">02</span><h2>Build with people.</h2><p>Work alongside communities that already share problems, routines, and ideas. Their feedback shapes the product.</p></div><div><span class="ed-principles-num">03</span><h2>Show the process.</h2><p>Share decisions, tests, costs, mistakes, and outcomes—and what AI made possible without pretending it did everything.</p></div></div></section><div class="ed-shelf"><p>More experiments, notes, and useful things along the way.</p><a href="/journal/">Explore all work</a></div>
+<div class="ed-shelf"><p>More experiments, notes, and useful things along the way.</p><a href="/journal/">Explore all work</a></div>
 <section class="ed-contact" id="contact" aria-labelledby="ed-connect-title"><div><div class="ed-label">Keep in touch</div><h2 id="ed-connect-title">Have something interesting in mind?</h2></div><div class="ed-contact-right"><p>Ideas, collaborations, operational puzzles, or simply a good conversation. I'd love to hear from you.</p><a href="mailto:jenna@jca-studio.com">Say hello</a></div></section>
 </main><footer class="ed-footer"><span>© 2026 JCA Studio · An independent space by Jenna Clark</span><span><a href="mailto:jenna@jca-studio.com">Email</a> · <a href="https://www.linkedin.com/in/jennaswyclark/" target="_blank" rel="noopener noreferrer">LinkedIn</a></span></footer></div>
 <script>(()=>{const slides=[...document.querySelectorAll('.ed-slide')],dots=[...document.querySelectorAll('.ed-showcase-dots button')],count=document.querySelector('.ed-showcase-count');if(!slides.length)return;let current=0;function show(i){current=(i+slides.length)%slides.length;slides.forEach((slide,j)=>{slide.hidden=j!==current;slide.classList.toggle('is-active',j===current)});dots.forEach((dot,j)=>{dot.classList.toggle('is-active',j===current);dot.setAttribute('aria-pressed',String(j===current))});count.textContent=String(current+1).padStart(2,'0')+' / '+String(slides.length).padStart(2,'0');}document.querySelector('.ed-showcase-prev').addEventListener('click',()=>show(current-1));document.querySelector('.ed-showcase-next').addEventListener('click',()=>show(current+1));dots.forEach((dot,i)=>dot.addEventListener('click',()=>show(i)));show(0)})();</script></body></html>
