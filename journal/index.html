@@ -47,6 +47,12 @@ body{background:#f9f8f5;color:#25242b;--blue:#4254d5;--burgundy:#b14c79;--rule:#
 .project-index-meta{margin-bottom:10px}
 .project-index-future{padding:20px 0;border-top:0}
 @media(max-width:720px){.project-index-item{grid-template-columns:106px minmax(0,1fr);gap:15px;align-items:start}.project-index-copy h2{font-size:clamp(19px,5vw,27px)!important}.project-index-copy>p{font-size:13px}.project-index-entries{font-size:11px!important}.project-index-art,.project-index-photo{aspect-ratio:1/1}.project-index-art img,.project-index-photo img{aspect-ratio:1/1!important}}
+
+/* Iteration 05: align Projects heading and subtitle with the project list */
+.project-list-heading{width:min(1080px,calc(100% - 72px));max-width:1080px;margin-left:max(36px,calc((100% - 1260px)/2));margin-right:auto;text-align:left;padding-left:0;padding-right:0}
+.project-list-heading .journal-title,.project-list-heading .subtitle{margin-left:0;margin-right:0;text-align:left}
+.project-index-list{width:min(1080px,calc(100% - 72px));margin-left:max(36px,calc((100% - 1260px)/2));margin-right:auto}
+@media(max-width:760px){.project-list-heading,.project-index-list{width:calc(100% - 40px);margin-left:20px;margin-right:20px}}
 </style></head><body><header class="mast"><div class="wrap mast-inner"><a href="/" class="logo" aria-label="JCA Studio home"><svg viewBox="0 0 124 84" role="img" aria-label="JCA Studio" xmlns="http://www.w3.org/2000/svg"><text x="1" y="44" fill="currentColor" font-family="Arial,sans-serif" font-weight="600" font-size="45" letter-spacing="-3.2">JC</text><path d="M59 47 L75 7" stroke="currentColor" stroke-width="2.9"/><text x="78" y="44" fill="currentColor" font-family="Arial,sans-serif" font-weight="600" font-size="45">A</text><text x="62" y="68" text-anchor="middle" fill="currentColor" font-family="Arial,sans-serif" font-size="12" font-weight="700" letter-spacing="6">STUDIO</text></svg></a><nav class="nav" aria-label="Main navigation"><a href="/journal/">Work</a><a href="/about/">About</a><a href="/#contact">Contact</a></nav></div></header><main><div class="wrap article-header project-list-heading"><div class="eyebrow">Projects</div><h1 class="journal-title">Projects<span class="dot">.</span></h1><p class="subtitle">Useful tools, playful experiments, and the stories behind them.</p></div>
 <section class="wrap project-index-list" aria-label="Project collection">
 <article class="project-index-item">
