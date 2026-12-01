@@ -22,7 +22,7 @@
 .landing{--violet:#5c2ca8;--lilac:#f1e9fb;--pink:#be2b78}
 .landing h1,.landing h2,.landing h3{font-family:var(--sans);letter-spacing:-.048em;text-wrap:balance}
 .landing-hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(320px,.94fr);gap:clamp(24px,5vw,80px);align-items:center;padding:70px 0 75px}
-.landing-hero h1{font-size:clamp(44px,5.6vw,84px);font-weight:700;line-height:1.04;margin:16px 0 24px}
+.landing-hero h1{font-size:clamp(29px,3.05vw,51px);font-weight:700;line-height:1.1;margin:16px 0 24px}.landing-headline-line{display:block;white-space:nowrap}
 .landing-hero .lead{font-size:clamp(18px,1.8vw,22px);line-height:1.58;color:var(--soft);max-width:600px}
 .landing-hero img{display:block;width:100%;height:auto;aspect-ratio:5/4;object-fit:cover;border-radius:10px}
 .landing-actions{display:flex;flex-wrap:wrap;gap:16px;align-items:center;margin:27px 0 14px}
@@ -54,7 +54,7 @@
 .landing-bottom h2{margin:10px 0 15px}
 .landing-bottom p{font-size:16px;line-height:1.7;color:#4e4755;max-width:780px}
 @media(max-width:850px){.landing-hero{grid-template-columns:1fr;padding:42px 0 58px}.landing-hero img{max-width:650px}.landing-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.landing-steps{grid-template-columns:1fr;gap:14px}.landing-visual{grid-template-columns:1fr}.landing-visual figure img{max-height:430px}}
-@media(max-width:550px){.landing-grid{grid-template-columns:1fr}.landing-hero h1{font-size:46px}.landing-section{padding:48px 0}.landing-actions{align-items:stretch}.landing-button{width:100%}}
+@media(max-width:550px){.landing-grid{grid-template-columns:1fr}.landing-hero h1{font-size:clamp(20px,5.8vw,34px)}.landing-section{padding:48px 0}.landing-actions{align-items:stretch}.landing-button{width:100%}}
 </style>
 </head>
 <body>
@@ -62,9 +62,9 @@
 <main class="landing">
 <section class="wrap landing-hero">
 <div><div class="eyebrow">Workout Challenge · A Discord bot by JCA Studio</div>
-<h1>Big goals. Small check-ins. A whole lot of hype<span class="dot">.</span></h1>
+<h1><span class="landing-headline-line">Big goals. Small check-ins.</span><span class="landing-headline-line">A whole lot of hype<span class="dot">.</span></span></h1>
 <p class="lead">Make fitness and accountability a group thing. Set your goals, check in as you go, tackle daily mini missions, and compete solo or in teams—all without leaving Discord.</p>
-<div class="landing-actions"><a class="landing-button" href="https://discord.com/oauth2/authorize?client_id=1572338408179638483" target="_blank" rel="noopener noreferrer">Add to Discord ↗</a><a class="secondary" href="#how-it-works">See how it works ↓</a></div>
+<div class="landing-actions"><a class="landing-button" href="https://discord.com/oauth2/authorize?client_id=1572338408179638483" target="_blank" rel="noopener noreferrer">Add to Discord</a><a class="secondary" href="#how-it-works">See how it works ↓</a></div>
 <p class="landing-note">Free to use for now. You'll need permission to add apps to your Discord server. Installation and first-time setup on a brand-new server are still being verified.</p>
 </div>
 <img src="/assets/chihuahua-workout-bot-website-art.webp" alt="Cheerful Chihuahua fitness mascot lifting a dumbbell beside a playful chat and checklist illustration" width="1402" height="1122" fetchpriority="high">
@@ -89,7 +89,7 @@
 <figure><img src="/bot-morning-roundup.png" alt="Illustration of a Discord challenge roundup with standings and goal progress" width="900" height="900" loading="lazy"><figcaption>Illustrative roundup preview; replace with a verified, anonymized live-server screenshot before wider promotion.</figcaption></figure>
 <div class="visual-text"><h3 style="font-size:clamp(24px,3vw,36px);margin:0 0 14px">A little competition. A lot of accountability.</h3><p>The bot keeps the scores, reminders and roundups moving so the group can focus on showing up for one another.</p><p>Individual goals count toward personal results, and team mode gives everyone a reason to root for their teammates.</p></div>
 </div></section>
-<section class="wrap landing-section"><div class="landing-bottom"><div class="landing-kicker">Ready to try it?</div><h2>Bring the challenge to your server.</h2><p>Start small with your own group. Set up the channels, invite your friends, and make the rules fit your community. This is an independent project and the experience is still evolving.</p><div class="landing-actions"><a class="landing-button" href="https://discord.com/oauth2/authorize?client_id=1572338408179638483" target="_blank" rel="noopener noreferrer">Add to Discord ↗</a><a class="secondary" href="/journal/workout-challenge-bot/">Read the story behind the build ↗</a></div><nav class="landing-legal" aria-label="App policies and support"><a href="https://github.com/jca-studio/workout-challenge-bot/blob/main/TERMS.md" target="_blank" rel="noopener noreferrer">Terms of Service</a><a href="https://github.com/jca-studio/workout-challenge-bot/blob/main/PRIVACY.md" target="_blank" rel="noopener noreferrer">Privacy Policy</a><a href="mailto:jenna@jca-studio.com?subject=Workout%20Challenge%20Bot%20Support">Get support</a></nav><p class="landing-note" style="margin-top:20px">Not affiliated with or endorsed by Discord. Choose activities that are safe for you; this bot is for motivation, not personalized health advice.</p></div></section>
+<section class="wrap landing-section"><div class="landing-bottom"><div class="landing-kicker">Ready to try it?</div><h2>Bring the challenge to your server.</h2><p>Start small with your own group. Set up the channels, invite your friends, and make the rules fit your community. This is an independent project and the experience is still evolving.</p><div class="landing-actions"><a class="landing-button" href="https://discord.com/oauth2/authorize?client_id=1572338408179638483" target="_blank" rel="noopener noreferrer">Add to Discord</a><a class="secondary" href="/journal/workout-challenge-bot/">Read the story behind the build ↗</a></div><nav class="landing-legal" aria-label="App policies and support"><a href="https://github.com/jca-studio/workout-challenge-bot/blob/main/TERMS.md" target="_blank" rel="noopener noreferrer">Terms of Service</a><a href="https://github.com/jca-studio/workout-challenge-bot/blob/main/PRIVACY.md" target="_blank" rel="noopener noreferrer">Privacy Policy</a><a href="mailto:jenna@jca-studio.com?subject=Workout%20Challenge%20Bot%20Support">Get support</a></nav><p class="landing-note" style="margin-top:20px">Not affiliated with or endorsed by Discord. Choose activities that are safe for you; this bot is for motivation, not personalized health advice.</p></div></section>
 </main>
 <footer class="wrap footer"><span>© 2026 JCA Studio · An independent space by Jenna Clark</span><span><a href="mailto:jenna@jca-studio.com">Email</a> · <a href="https://www.linkedin.com/in/jennaswyclark/" target="_blank" rel="noopener noreferrer">LinkedIn</a><span class="dot"> ●</span></span></footer>
 </body></html>
