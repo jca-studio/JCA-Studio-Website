@@ -174,3 +174,6 @@ body,.edition{background:var(--studio-cream)!important;color:var(--ink)!importan
 .story-heading .eyebrow,.bot-hero .eyebrow,.article-header .eyebrow{color:var(--studio-aubergine)!important}
 .story-receipts,.receipts-panel,.bot-gallery{border-color:var(--rule)}
 .mast .nav a:hover{color:var(--studio-aubergine)!important}
+
+/* Ensure hero overline remains an overline instead of inheriting the intro paragraph scale. */
+.edition .ed-intro p.studio-hero-kicker{font-size:11px!important;font-weight:800!important;letter-spacing:.16em!important;line-height:1.6!important;text-transform:uppercase!important;color:var(--studio-forest)!important;margin:0 0 13px!important}
