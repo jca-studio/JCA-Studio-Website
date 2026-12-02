@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#F9F8F5">
+<title>AI Receipts | JC/A Studio</title>
+<meta name="description" content="What AI tools I use, what each helps with, and the human decisions behind the projects at JC/A Studio.">
+<link rel="canonical" href="https://www.jca-studio.com/ai-receipts/">
+<link rel="stylesheet" href="/styles.css"><link rel="stylesheet" href="/studio-theme.css">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<style>
+/* One scoped design system for AI Receipts; overrides inherited styles rather than stacking old page variants. */
+.receipts-showcase{max-width:1210px;padding:30px 0 65px;font-family:var(--sans);color:#191A1D}
+.receipts-showcase *{box-sizing:border-box}
+.receipts-showcase h1,.receipts-showcase h2,.receipts-showcase h3,.receipts-showcase p,.receipts-showcase th{font-family:var(--sans)!important;letter-spacing:normal;text-transform:none!important}
+.receipts-showcase section{border:0;margin:0}
+.receipts-top{position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(150px,.25fr);gap:20px;align-items:center;min-height:190px}
+.receipts-top-copy{position:relative;z-index:1;max-width:850px}
+.receipts-top h1{font-size:clamp(42px,5.3vw,76px)!important;letter-spacing:-.066em!important;line-height:1.07!important;font-weight:750!important;margin:0 0 12px!important;color:#191A1D!important}
+.receipts-top h1:after{content:'';display:block;height:4px;background:#C9EB32;width:75px;margin-top:9px;border-radius:4px}
+.receipts-opening{font:700 clamp(17px,1.75vw,23px)/1.37 var(--sans);max-width:790px;margin:0 0 11px!important}
+.receipts-explanation{font:400 15px/1.59 var(--sans);color:#44464B;max-width:810px;margin:0!important}
+.receipts-corner-art{position:absolute;right:0;top:5px;width:170px;height:180px;overflow:hidden;pointer-events:none}
+.receipts-corner-art i,.receipts-corner-art b,.receipts-corner-art em{position:absolute;display:block;border-radius:50%;transform:rotate(-28deg)}
+.receipts-corner-art i{width:280px;height:175px;right:-145px;top:-112px;background:#0B5239}
+.receipts-corner-art b{width:320px;height:100px;right:-110px;top:70px;background:#D6F052}
+.receipts-corner-art em{width:275px;height:135px;right:-128px;top:134px;background:#0B5239}
+.receipts-pillars{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;margin:28px 0 20px!important;padding:18px 0 22px;border-bottom:1px solid #E5E1DC!important}
+.receipts-pillars article{display:flex;gap:15px;align-items:flex-start;min-width:0;padding-right:13px}
+.receipts-pillars article+article{border-left:1px solid #DDD9D5;padding-left:18px}
+.receipts-pillar-symbol{display:grid;place-items:center;width:44px;height:44px;flex:0 0 44px;border-radius:50%;font:700 28px var(--sans);color:#15291C}
+.receipts-pillar-symbol--lime{background:#E2F384}
+.receipts-pillar-symbol--blue{background:#D5EAF3}
+.receipts-pillar-symbol--pink{background:#F7D9E6}
+.receipts-pillars h2{font:750 16px/1.2 var(--sans)!important;letter-spacing:-.025em!important;margin:1px 0 7px!important;color:#191A1D}
+.receipts-pillars p{font:400 13px/1.48 var(--sans);margin:0;color:#44464A}
+.receipts-method{display:grid;grid-template-columns:.75fr 1.6fr;gap:25px;border-bottom:1px solid #E5E1DC!important;padding:5px 0 22px!important;margin-bottom:29px!important}
+.receipts-method h2{font:750 18px/1.3 var(--sans)!important;letter-spacing:-.02em!important;margin:0!important}
+.receipts-method p{font:400 14px/1.63 var(--sans);margin:0;color:#47484C}
+.receipts-tools-head{display:flex;justify-content:space-between;align-items:end;gap:22px}
+.receipts-tools-head h2,.receipts-journal h2{font:750 clamp(24px,2.6vw,34px)/1.15 var(--sans)!important;letter-spacing:-.05em!important;margin:0 0 6px!important;color:#191A1D}
+.receipts-tools-head p,.receipts-table-group>p,.receipts-journal>div>p{font:400 14px/1.6 var(--sans);color:#52535A;margin:0}
+.receipts-search{display:flex;flex-direction:column;gap:5px;min-width:225px}
+.receipts-search label{font:650 12px/1.3 var(--sans)!important;color:#45474A}
+.receipts-search input{font:400 13px var(--sans);padding:10px 13px;border:1px solid #CBCBC7;border-radius:10px;background:#FFFCF7;color:#191A1D;width:100%}
+.receipts-filters{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0 23px}
+.receipts-filters button{cursor:pointer;border:1px solid #D8D5D0;border-radius:999px;background:transparent;padding:8px 12px;font:650 12px var(--sans);color:#31343B}
+.receipts-filters button[aria-pressed=true]{color:#fff;background:#204B3A;border-color:#204B3A}
+.receipts-table-group{margin:18px 0 23px}
+.receipts-table-group h3{font:750 20px/1.2 var(--sans)!important;letter-spacing:-.03em!important;margin:0 0 8px!important;color:#191A1D}
+.receipts-table-group>p{margin:0 0 12px!important}
+.receipts-table-scroll{overflow-x:auto;max-width:100%}
+.receipts-data-table{border-collapse:collapse;width:100%;font:400 13px/1.45 var(--sans);color:#303238}
+.receipts-data-table thead{background:#E8EFEB}
+.receipts-data-table th,.receipts-data-table td{text-align:left;padding:12px 13px;vertical-align:top;border-bottom:1px solid #E7E5E2}
+.receipts-data-table thead th{font:750 12px/1.45 var(--sans)!important;color:#191A1D}
+.receipts-data-table tbody th{font:750 14px/1.45 var(--sans)!important;min-width:155px}
+.receipts-data-table tbody th a{color:#191A1D;text-decoration:none}
+.receipts-data-table tbody th a:hover{color:#295ACD;text-decoration:underline}
+.receipts-data-table tbody td:nth-child(2){min-width:120px}
+.receipts-data-table tbody td:nth-child(3){min-width:260px}
+.receipts-data-table tbody td:nth-child(4){min-width:200px}
+.receipts-data-table tbody tr[hidden]{display:none!important}
+.receipts-data-table tbody tr:nth-child(even){background:#FFFCF7}
+.receipts-showcase .tool-kind{display:inline-flex;align-items:center;white-space:nowrap;border-radius:999px;font:650 11px/1.2 var(--sans)!important;padding:5px 9px;color:#26262B;text-transform:none!important}
+.receipts-showcase .tool-kind--assistant{background:#F2DCE9}
+.receipts-showcase .tool-kind--ai-tool{background:#E7EFAD}
+.receipts-showcase .tool-kind--platform{background:#D5EAF4}
+.receipt-tally{font:500 12px var(--sans);color:#626269;margin:8px 0 0}
+.receipt-empty{font:600 14px var(--sans);padding:15px 0}
+.receipts-fineprint{font:400 13px/1.55 var(--sans);color:#51545A;background:#DFEEF9;border-radius:12px;padding:15px 19px;margin:14px 0 0!important}
+.receipts-journal{border-top:1px solid #E5E1DC!important;padding:26px 0 5px;margin-top:35px!important}
+.receipts-journal .receipts-reading{max-width:100%;display:grid;grid-template-columns:minmax(0,1fr);column-gap:0;max-width:870px;margin:15px 0 0}
+.receipts-journal .receipts-reading li{border-top:1px solid #E5E1DC;padding:13px 0}
+.receipts-journal .receipts-reading a{font:700 14px/1.42 var(--sans);text-decoration:none}
+.receipts-journal .receipts-reading a:hover{color:#295ACD;text-decoration:underline}
+.receipts-journal .receipts-reading time{font:400 11px/1.5 var(--sans);margin-top:5px}
+@media(max-width:850px){.receipts-pillars{gap:10px}.receipts-pillars article{gap:8px;padding-right:5px}.receipts-pillars article+article{padding-left:10px}.receipts-pillar-symbol{width:36px;height:36px;flex-basis:36px;font-size:22px}.receipts-top{grid-template-columns:1fr;padding-right:105px}.receipts-corner-art{width:125px;height:145px}.receipts-method{grid-template-columns:1fr}.receipts-data-table{min-width:700px}}
+@media(max-width:650px){.receipts-showcase{padding-top:24px}.receipts-top{padding-right:0}.receipts-corner-art{opacity:.3}.receipts-pillars{grid-template-columns:1fr;gap:16px}.receipts-pillars article+article{border-left:0;padding-left:0}.receipts-pillars article{gap:13px}.receipts-tools-head{align-items:stretch;flex-direction:column}.receipts-search{min-width:0;width:100%}.receipts-journal .receipts-reading{grid-template-columns:1fr}.receipts-data-table{min-width:675px}}
+
+/* Final copy/layout pass: method first, three steps second, and no decorative corner art. */
+.receipts-top{display:block!important;min-height:0!important;padding-right:0!important}
+.receipts-top-copy{max-width:880px!important}
+.receipts-corner-art{display:none!important}
+.receipts-method{margin:25px 0 0!important;padding:22px 0!important;border-top:1px solid #E5E1DC!important;border-bottom:0!important;grid-template-columns:.65fr 1.7fr!important}
+.receipts-pillars{margin:4px 0 28px!important;border-top:0!important}
+.receipts-journal .receipts-reading{display:block!important;max-width:870px!important}
+.receipts-journal .receipts-reading li{display:block!important}
+@media(max-width:850px){.receipts-method{grid-template-columns:1fr!important;gap:10px!important}}
+</style></head>
+<body>
+<header class="mast"><div class="wrap mast-inner">
+<a href="/" class="logo" aria-label="JC/A Studio home"><span class="studio-wordmark">J<span class="studio-slash">/</span>CA <span class="studio-name">Studio</span></span></a>
+<nav class="nav" aria-label="Main navigation"><a href="/journal/">Projects</a><a href="/about/">About</a><a href="/about/#contact">Contact</a></nav>
+</div></header>
+<main class="wrap receipts-showcase" id="main-content">
+<section class="receipts-top" aria-labelledby="receipts-title">
+  <div class="receipts-top-copy">
+    <h1 id="receipts-title">AI Receipts</h1>
+    <p class="receipts-opening">Technology is most interesting when it helps people do something useful, work better, or connect with one another.</p>
+    <p class="receipts-explanation">This is my running record of how I use AI, how individual tools fit together, and where my own judgment, testing, and collaboration with other people matter most. I share it because transparency helps build practical AI literacy.</p>
+  </div>
+  
+</section>
+<section class="receipts-method" aria-labelledby="receipts-method-title"><h2 id="receipts-method-title">How I work with AI</h2><p>I start with a problem, not a tool. AI helps me build and explore possibilities, prototype faster, and test ideas. I choose models and supporting platforms based on what each does well, and I keep exploring new additions to my toolbox. Real-world feedback—not the technology alone—determines what I change, improve, or stop.</p></section>
+<section class="receipts-pillars" aria-label="Three steps in my approach">
+ <article><span class="receipts-pillar-symbol receipts-pillar-symbol--lime" aria-hidden="true">◎</span><div><h2>1. Start with people.</h2><p>Begin with a real problem or idea and keep the people who will use it in mind.</p></div></article>
+ <article><span class="receipts-pillar-symbol receipts-pillar-symbol--blue" aria-hidden="true">◇</span><div><h2>2. Use the right tools.</h2><p>Combine tools for each job, test alternatives, and keep learning.</p></div></article>
+ <article><span class="receipts-pillar-symbol receipts-pillar-symbol--pink" aria-hidden="true">↻</span><div><h2>3. Show the work.</h2><p>Listen, test with people, iterate, and share what actually happened.</p></div></article>
+</section>
+<section class="receipts-directory" aria-labelledby="receipt-tools-title">
+ <div class="receipts-tools-head"><div><h2 id="receipt-tools-title">The tools I actually use</h2><p>A catalog of tools I use day to day: what each does, how I integrate it, and where it shows up in my projects.</p></div><div class="receipts-search"><label for="receipt-query">Search tools</label><input id="receipt-query" type="search" placeholder="Search tools…" autocomplete="off" aria-controls="receipt-ai-table receipt-platform-table"></div></div>
+ <div class="receipts-filters" role="group" aria-label="Filter tools"><button type="button" data-filter="all" aria-pressed="true">All tools</button><button type="button" data-filter="assistant" aria-pressed="false">AI assistants</button><button type="button" data-filter="ai-tool" aria-pressed="false">AI-powered tools</button><button type="button" data-filter="platform" aria-pressed="false">Platforms</button></div>
+ <div class="receipts-table-group" id="receipts-ai-group"><h3>AI assistants and tools</h3><div class="receipts-table-scroll"><table class="receipts-data-table" id="receipt-ai-table"><thead><tr><th scope="col">Tool</th><th scope="col">Type</th><th scope="col">How I use it</th><th scope="col">Projects</th></tr></thead><tbody><tr data-tool-row data-category="assistant" data-search="claude ai assistant code, technical integration, debugging and testing clarkos · fitness bot · manifesting cat"><th scope="row"><a href="https://claude.ai" target="_blank" rel="noopener noreferrer">Claude</a></th><td><span class="tool-kind tool-kind--assistant">AI assistant</span></td><td>Code, technical integration, debugging and testing</td><td>Clarkos · Fitness bot · Manifesting Cat</td></tr><tr data-tool-row data-category="assistant" data-search="chatgpt ai assistant editing, design, editorial planning and website implementation jc/a studio · clarkos journal"><th scope="row"><a href="https://chatgpt.com" target="_blank" rel="noopener noreferrer">ChatGPT</a></th><td><span class="tool-kind tool-kind--assistant">AI assistant</span></td><td>Editing, design, editorial planning and website implementation</td><td>JC/A Studio · Clarkos journal</td></tr><tr data-tool-row data-category="assistant" data-search="gemini ai assistant brainstorming, alternatives and challenging ideas clarkos journal"><th scope="row"><a href="https://gemini.google.com" target="_blank" rel="noopener noreferrer">Gemini</a></th><td><span class="tool-kind tool-kind--assistant">AI assistant</span></td><td>Brainstorming, alternatives and challenging ideas</td><td>Clarkos journal</td></tr><tr data-tool-row data-category="ai-tool" data-search="granola ai-powered tool transcription, notes and collecting feedback clarkos journal"><th scope="row"><a href="https://www.granola.ai" target="_blank" rel="noopener noreferrer">Granola</a></th><td><span class="tool-kind tool-kind--ai-tool">AI-powered tool</span></td><td>Transcription, notes and collecting feedback</td><td>Clarkos journal</td></tr><tr data-tool-row data-category="ai-tool" data-search="heygen ai-powered tool experimenting with article narration voices clarkos journal"><th scope="row"><a href="https://www.heygen.com" target="_blank" rel="noopener noreferrer">HeyGen</a></th><td><span class="tool-kind tool-kind--ai-tool">AI-powered tool</span></td><td>Experimenting with article narration voices</td><td>Clarkos journal</td></tr><tr data-tool-row data-category="ai-tool" data-search="ai voice generator ai-powered tool testing voiceovers for build journal stories clarkos journal"><th scope="row">AI Voice Generator</th><td><span class="tool-kind tool-kind--ai-tool">AI-powered tool</span></td><td>Testing voiceovers for build journal stories</td><td>Clarkos journal</td></tr></tbody></table></div></div>
+ <div class="receipts-table-group" id="receipts-platform-group"><h3>Platforms I use with AI</h3><p>Software and infrastructure that turn prototypes into working experiences.</p><div class="receipts-table-scroll"><table class="receipts-data-table" id="receipt-platform-table"><thead><tr><th scope="col">Platform</th><th scope="col">Type</th><th scope="col">How I use it</th><th scope="col">Projects</th></tr></thead><tbody><tr data-tool-row data-category="platform" data-search="python / discord.py development building bot commands, scoring and automation fitness bot"><th scope="row"><a href="https://www.python.org" target="_blank" rel="noopener noreferrer">Python / discord.py</a></th><td><span class="tool-kind tool-kind--platform">Development</span></td><td>Building bot commands, scoring and automation</td><td>Fitness bot</td></tr><tr data-tool-row data-category="platform" data-search="discord community platform sign-ups, check-ins, reminders and participation fitness bot · manifesting cat"><th scope="row"><a href="https://discord.com" target="_blank" rel="noopener noreferrer">Discord</a></th><td><span class="tool-kind tool-kind--platform">Community platform</span></td><td>Sign-ups, check-ins, reminders and participation</td><td>Fitness bot · Manifesting Cat</td></tr><tr data-tool-row data-category="platform" data-search="sqlite database storing challenge data fitness bot"><th scope="row"><a href="https://sqlite.org" target="_blank" rel="noopener noreferrer">SQLite</a></th><td><span class="tool-kind tool-kind--platform">Database</span></td><td>Storing challenge data</td><td>Fitness bot</td></tr><tr data-tool-row data-category="platform" data-search="github development platform source control and code updates clarkos · fitness bot · jc/a studio"><th scope="row"><a href="https://github.com" target="_blank" rel="noopener noreferrer">GitHub</a></th><td><span class="tool-kind tool-kind--platform">Development platform</span></td><td>Source control and code updates</td><td>Clarkos · Fitness bot · JC/A Studio</td></tr><tr data-tool-row data-category="platform" data-search="railway hosting hosting the discord bot fitness bot"><th scope="row"><a href="https://railway.com" target="_blank" rel="noopener noreferrer">Railway</a></th><td><span class="tool-kind tool-kind--platform">Hosting</span></td><td>Hosting the Discord bot</td><td>Fitness bot</td></tr><tr data-tool-row data-category="platform" data-search="firebase realtime database synchronizing multiplayer sessions clarkos"><th scope="row"><a href="https://firebase.google.com" target="_blank" rel="noopener noreferrer">Firebase</a></th><td><span class="tool-kind tool-kind--platform">Realtime database</span></td><td>Synchronizing multiplayer sessions</td><td>Clarkos</td></tr><tr data-tool-row data-category="platform" data-search="vercel hosting hosting and previewing the jc/a studio website jc/a studio"><th scope="row"><a href="https://vercel.com" target="_blank" rel="noopener noreferrer">Vercel</a></th><td><span class="tool-kind tool-kind--platform">Hosting</span></td><td>Hosting and previewing the JC/A Studio website</td><td>JC/A Studio</td></tr></tbody></table></div></div>
+ <p id="receipt-empty" class="receipt-empty" hidden>No tools match your search. Try another keyword or filter.</p>
+ <p class="receipt-tally" id="receipt-tally" aria-live="polite">Showing 13 tools</p>
+ <p class="receipts-fineprint"><em>I'm always exploring new tools, so this list will evolve. I also want to share usage frequency, costs, and results, but won't publish percentages without comparable data. An AI-assisted build does not necessarily use an AI model when someone runs it.</em></p>
+</section>
+<section class="receipts-journal" aria-labelledby="receipts-journal-title">
+ <div><h2 id="receipts-journal-title">Receipts in the build journals</h2><p>Specific examples of what the tools contributed, alongside the decisions, testing, and tradeoffs.</p></div>
+ <ul class="receipts-reading">
+  <li><a href="/journal/workout-challenge-bot/#bot-receipts-heading">Fitness &amp; Accountability Challenge Bot</a><time datetime="2026-11-18">Nov 18, 2026 · Development and supporting platforms</time></li>
+  <li><a href="/journal/clarkos-release/#launch-receipts-heading">Clarkos Is Ready.</a><time datetime="2026-11-18">Nov 18, 2026 · AI development, writing, and voice experiments</time></li>
+  <li><a href="/journal/six-weeks-already-playable/">I Gave Myself Six Weeks to Build an App.</a><time datetime="2026-11-05">Nov 5, 2026 · Prototyping and technical integration</time></li>
+  <li><a href="/journal/christmas-tradition/">Can AI Help Me Save a 30-Year-Old Christmas Tradition?</a><time datetime="2026-11-04">Nov 4, 2026 · Initial documented AI Receipts</time></li>
+ </ul>
+</section>
+</main>
+<footer class="studio-site-footer" id="contact" aria-label="Site footer"><div class="studio-footer-wrap"><div class="studio-footer-content"><div class="studio-footer-intro"><h2>Want to connect?</h2><p>Have something interesting in mind? Ideas, collaborations, or just conversation—I'd love to connect.</p><a href="mailto:jenna@jca-studio.com">Say hello →</a></div><div class="studio-footer-col"><h3>Explore</h3><a href="/">Home</a><a href="/journal/">Projects</a><a href="/ai-receipts/">AI Receipts</a><a href="/about/">About</a></div><div class="studio-footer-col"><h3>Connect</h3><a href="/about/#contact">Contact</a><a href="https://www.linkedin.com/in/jennaswyclark/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a><a href="mailto:jenna@jca-studio.com">Email ↗</a></div></div><div class="studio-footer-foot">© 2026 JC/A Studio · An independent space by Jenna Clark</div></div></footer>
+<script>(function(){const q=document.getElementById('receipt-query'),buttons=[...document.querySelectorAll('[data-filter]')],rows=[...document.querySelectorAll('[data-tool-row]')],empty=document.getElementById('receipt-empty'),tally=document.getElementById('receipt-tally'),ai=document.getElementById('receipts-ai-group'),platforms=document.getElementById('receipts-platform-group');if(!q||!rows.length)return;let active='all';function update(){const term=q.value.trim().toLowerCase();let n=0;rows.forEach(row=>{const visible=(active==='all'||row.dataset.category===active)&&row.dataset.search.includes(term);row.hidden=!visible;if(visible)n++});ai.hidden=!ai.querySelector('tbody tr:not([hidden])');platforms.hidden=!platforms.querySelector('tbody tr:not([hidden])');empty.hidden=n!==0;tally.textContent='Showing '+n+' of '+rows.length+' tools'}q.addEventListener('input',update);buttons.forEach(b=>b.addEventListener('click',()=>{active=b.dataset.filter;buttons.forEach(x=>x.setAttribute('aria-pressed',String(x===b)));update()}));update()})();</script></body></html>
