@@ -273,3 +273,57 @@ body,.edition{background:var(--studio-cream)!important;color:var(--ink)!importan
 @media(max-width:540px){
  .edition .studio-home-hero .ed-intro h1{font-size:clamp(34px,8.8vw,49px)!important}
 }
+
+/* Revision: professional clarity, true ink typography, preserved editorial grid */
+:root,body,.edition{--ink:#191A1D;--studio-forest:#204B3A;--soft:#55545A}
+.studio-wordmark{
+ font-family:var(--sans)!important;font-weight:800!important;
+ font-size:clamp(23px,2.35vw,33px)!important;
+ letter-spacing:-.075em!important;color:#191A1D!important;
+}
+.studio-wordmark .studio-slash{color:#9FC817}
+.edition .ed-intro h1,.edition .ed-intro h1 em{
+ color:#191A1D!important;font-family:var(--sans)!important;font-weight:750!important;
+}
+.edition .ed-intro h1 em{font-style:normal!important}
+.studio-home-hero{display:block!important;max-width:1000px;margin:0 auto}
+.studio-home-hero .ed-intro{padding:46px 0 51px!important;text-align:left}
+.edition .studio-home-hero .ed-intro h1{max-width:1040px!important;font-size:clamp(42px,5.3vw,76px)!important;line-height:1.09!important}
+.studio-home-hero .ed-intro p:not(.studio-hero-kicker){max-width:840px!important}
+.studio-lower--compact{grid-template-columns:minmax(0,1.35fr) minmax(300px,.75fr)!important;gap:clamp(28px,5vw,80px)!important;margin-top:44px!important}
+.studio-lower--compact .studio-writing{padding:11px 0}
+.studio-lower--compact .studio-receipts{min-height:275px}
+.studio-build-content h3{color:#191A1D!important}
+.studio-build-content p{color:#303139}
+.studio-build-image .studio-build-tag{z-index:5}
+.studio-manifesting-editorial{display:flex!important;flex-direction:column;justify-content:center;align-items:center;text-align:center;isolation:isolate}
+.studio-manifesting-editorial:before{content:''!important;position:absolute!important;inset:10% 5% auto auto!important;width:170px!important;height:170px!important;border-radius:50%!important;background:#D6F052!important;opacity:.6!important}
+.studio-manifesting-year{position:relative;z-index:2;font:800 clamp(64px,8vw,110px)/1 var(--sans);letter-spacing:-.1em;color:#742B67}
+.studio-manifesting-word{position:relative;z-index:2;font:700 15px/1.4 var(--sans);color:#191A1D;margin-top:4px}
+.project-list-heading .journal-title,.about-page h1,.project-index-copy h2,.landing h1,.landing h2{color:#191A1D!important}
+.project-index-copy h2{color:#191A1D!important}
+.about-page .about-intro-layout h1{color:#191A1D!important}
+.about-page{padding-top:16px!important;padding-bottom:56px!important}
+.about-intro-layout{grid-template-columns:minmax(0,1fr) clamp(180px,23vw,270px)!important;gap:clamp(24px,4vw,55px)!important}
+.about-page .about-intro-layout h1{margin:8px 0 13px!important}
+.about-page .about-intro-layout .about-deck{font-size:clamp(19px,2vw,25px)!important;line-height:1.4!important}
+.about-page .about-body{padding-top:15px!important;gap:clamp(22px,4vw,65px)!important}
+.about-page .about-copy p{font-size:clamp(15px,1.35vw,18px)!important;line-height:1.65!important;margin:0 0 15px!important}
+.about-page .about-meta{margin-top:17px!important;padding-top:14px!important}
+.about-approach{margin-top:32px!important;padding-top:20px!important}
+.about-approach h2{margin:9px 0 16px!important}
+.about-approach-grid{gap:clamp(15px,2vw,30px)!important}
+.about-approach-grid p{margin:8px 0!important}
+.about-page .about-contact{margin-top:36px!important;padding:clamp(25px,3vw,42px)!important}
+.about-page .about-contact h2{font-family:var(--sans)!important;font-size:clamp(29px,3.2vw,45px)!important;letter-spacing:-.045em!important}
+.about-page .about-contact p{font-size:16px;line-height:1.55;margin:0 0 14px}
+@media(max-width:750px){
+ .studio-lower--compact{grid-template-columns:1fr!important}
+ .studio-home-hero .ed-intro{padding:27px 0 32px!important}
+ .about-intro-layout{grid-template-columns:minmax(0,1fr) 140px!important}
+}
+@media(max-width:540px){
+ .about-intro-layout{grid-template-columns:minmax(0,1fr) 105px!important;gap:13px!important}
+ .about-page .about-intro-layout .about-deck{font-size:16px!important}
+ .studio-manifesting-year{font-size:80px}
+}
