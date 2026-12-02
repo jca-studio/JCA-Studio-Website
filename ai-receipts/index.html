@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#F9F8F5">
+<title>AI Receipts | JC/A Studio</title>
+<meta name="description" content="What AI tools I use, what each helps with, and the human decisions behind the projects at JC/A Studio.">
+<link rel="canonical" href="https://www.jca-studio.com/ai-receipts/">
+<link rel="stylesheet" href="/styles.css"><link rel="stylesheet" href="/studio-theme.css">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<style>
+.receipts-index{padding:40px 0 85px;max-width:1080px}
+.receipts-index .eyebrow{font:800 11px/1.5 var(--sans);letter-spacing:.11em;text-transform:uppercase;color:var(--burgundy);margin-bottom:13px}
+.receipts-index h1{font:800 clamp(46px,6vw,77px)/1.05 var(--sans);letter-spacing:-.075em;color:var(--ink);margin:0 0 19px}
+.receipts-index .intro{max-width:800px;font:400 clamp(18px,2vw,23px)/1.55 var(--sans);color:var(--soft);margin:0 0 18px}
+.receipts-index .note{max-width:830px;font:400 14px/1.6 var(--sans);color:var(--soft)}
+.receipts-index h2{font:750 clamp(25px,3vw,37px)/1.17 var(--sans);letter-spacing:-.04em;margin:0 0 16px}
+.receipts-index h3{font:750 19px/1.2 var(--sans);margin:0 0 10px}
+.receipts-index section{padding-top:34px;margin-top:32px;border-top:1px solid var(--rule)}
+.receipts-feature{background:#DCEBF9;padding:25px;border-radius:20px;display:grid;grid-template-columns:minmax(0,1.4fr) minmax(230px,.6fr);gap:30px}
+.receipts-feature p{font-size:15px;line-height:1.65;margin:0}
+.receipts-feature strong{color:#7E2E67}
+.receipts-distinction{background:#FBE2ED;border-radius:14px;padding:17px 20px;font:500 14px/1.55 var(--sans)}
+.receipts-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.receipts-card{background:#FFFCFA;border:1px solid var(--rule);border-radius:16px;padding:22px}
+.receipts-card h3{color:#212127}
+.receipts-card p{font:400 14px/1.6 var(--sans);margin:0;color:var(--soft)}
+.receipts-chip{display:inline-block;border-radius:999px;padding:4px 9px;background:#D6F052;font:800 10px var(--sans);margin-bottom:12px;text-transform:uppercase}
+.receipts-chip.secondary{background:#F7D5E8}
+.receipts-bars{display:grid;gap:16px;max-width:770px;margin-top:26px}
+.receipts-bar-header{display:flex;justify-content:space-between;gap:12px;font:700 14px var(--sans);margin-bottom:6px}
+.receipts-bar-track{background:#E9E5E3;border-radius:15px;overflow:hidden;height:12px}
+.receipts-bar-track span{display:block;height:100%;background:#305443;border-radius:15px}
+.receipts-bar:nth-child(2n) .receipts-bar-track span{background:#8F295F}
+.receipts-bar:nth-child(3n) .receipts-bar-track span{background:#3654D7}
+.receipts-reading{list-style:none;padding:0;margin:0}
+.receipts-reading li{border-top:1px solid var(--rule);padding:14px 0}
+.receipts-reading a{color:var(--ink);font-weight:700}
+.receipts-reading a:hover{color:var(--blue)}
+.receipts-reading time{display:block;color:var(--soft);font-size:12px;margin-top:4px}
+.receipts-meta{font-size:13px;color:var(--soft);margin-top:12px}
+.receipts-resources{background:#204B3A;border-radius:20px;padding:25px;color:white}
+.receipts-resources h2{color:white}
+.receipts-resources p{color:#E4EFE6;font:400 15px/1.6 var(--sans)}
+.receipts-resources a{color:#D6F052;text-decoration:underline;text-underline-offset:3px}
+@media(max-width:700px){.receipts-index{padding-top:26px}.receipts-feature,.receipts-grid{grid-template-columns:1fr}.receipts-index section{margin-top:24px;padding-top:25px}.receipts-feature{gap:14px}}
+</style>
+</head>
+<body>
+<header class="mast"><div class="wrap mast-inner">
+<a href="/" class="logo" aria-label="JC/A Studio home"><span class="studio-wordmark">J<span class="studio-slash">/</span>CA <span class="studio-name">Studio</span></span></a>
+<nav class="nav" aria-label="Main navigation"><a href="/journal/">Projects</a><a href="/ai-receipts/" aria-current="page">AI Receipts</a><a href="/about/">About</a><a href="/about/#contact">Contact</a></nav>
+</div></header>
+<main class="wrap receipts-index">
+<div class="eyebrow">A transparent working record</div>
+<h1>AI Receipts<span class="dot">.</span></h1>
+<p class="intro">The real tools behind the things I build, write, and test—and what still comes down to human decisions.</p>
+<p class="note">I'm not interested in pretending every tool is AI, or that using a tool is the same as getting a result. This is an evolving record of where AI assisted, where the rest of the stack fits in, and how I work across tools.</p>
+
+<section aria-labelledby="approach">
+<h2 id="approach">How I work with AI</h2>
+<div class="receipts-feature"><div><p>I use different models for different parts of the process: <strong>Claude</strong> for technical integration and development, <strong>ChatGPT</strong> for editing, design, and website work, and <strong>Gemini</strong> for idea exploration and challenging assumptions. I use <strong>Granola</strong> to capture notes and feedback. The tools help me move from an idea to something usable; I still choose the problems, make tradeoffs, test the experience, and decide what belongs in the final product.</p></div><aside class="receipts-distinction"><strong>One important distinction</strong><p>These are AI-assisted builds. The bots don't necessarily call an AI model when someone uses them. Python, Discord, GitHub, Railway, Firebase, and Vercel are supporting technologies—not AI models.</p></aside></div>
+</section>
+
+<section aria-labelledby="tools">
+<h2 id="tools">Tools in the workflow</h2>
+<div class="receipts-grid">
+<article class="receipts-card"><span class="receipts-chip">AI assistant</span><h3>Claude</h3><p>Product logic, development, technical integration, testing, troubleshooting, and deployment guidance. Also used to build Manifesting Cat, whose case study is in progress.</p></article>
+<article class="receipts-card"><span class="receipts-chip">AI assistant</span><h3>ChatGPT</h3><p>Editorial planning, writing and editing, design exploration, website implementation, and review of positioning and structure.</p></article>
+<article class="receipts-card"><span class="receipts-chip">AI assistant</span><h3>Gemini</h3><p>Brainstorming, alternative angles, challenging assumptions, and thought partnership.</p></article>
+<article class="receipts-card"><span class="receipts-chip secondary">AI-assisted notes</span><h3>Granola</h3><p>Transcription, note-taking, and collecting and organizing feedback.</p></article>
+<article class="receipts-card"><span class="receipts-chip secondary">Audio experiments</span><h3>AI Voice Generator &amp; HeyGen</h3><p>Experiments with narrated article versions and voice selection. These are exploratory uses, not claims of a finished audio product.</p></article>
+<article class="receipts-card"><span class="receipts-chip secondary">Supporting infrastructure</span><h3>Not AI models</h3><p>Discord, Python/discord.py, SQLite, GitHub, Railway, Firebase, and Vercel provide the code, platform, data, and deployment infrastructure for different projects.</p></article>
+</div>
+</section>
+
+<section aria-labelledby="usage">
+<h2 id="usage">What the documented receipts show</h2>
+<p class="note">These counts show <strong>how many of the four published build-journal articles mention each AI tool</strong>. They do <em>not</em> measure hours, prompts, cost, quality, or the actual share of work completed by a tool. I'll add real usage ratios only when I have a consistent basis for measuring them.</p>
+<div class="receipts-bars" role="img" aria-label="AI tool mentions across four published build articles: Claude four, ChatGPT three, Gemini three, Granola two, AI Voice Generator two, HeyGen two.">
+<div class="receipts-bar"><div class="receipts-bar-header"><span>Claude</span><span>4 of 4 articles</span></div><div class="receipts-bar-track"><span style="width:100%"></span></div></div>
+<div class="receipts-bar"><div class="receipts-bar-header"><span>ChatGPT</span><span>3 of 4 articles</span></div><div class="receipts-bar-track"><span style="width:75%"></span></div></div>
+<div class="receipts-bar"><div class="receipts-bar-header"><span>Gemini</span><span>3 of 4 articles</span></div><div class="receipts-bar-track"><span style="width:75%"></span></div></div>
+<div class="receipts-bar"><div class="receipts-bar-header"><span>Granola</span><span>2 of 4 articles</span></div><div class="receipts-bar-track"><span style="width:50%"></span></div></div>
+<div class="receipts-bar"><div class="receipts-bar-header"><span>AI Voice Generator</span><span>2 of 4 articles</span></div><div class="receipts-bar-track"><span style="width:50%"></span></div></div>
+<div class="receipts-bar"><div class="receipts-bar-header"><span>HeyGen</span><span>2 of 4 articles</span></div><div class="receipts-bar-track"><span style="width:50%"></span></div></div>
+</div>
+<p class="receipts-meta">Source: four published build-journal articles from November 4–18, 2026. Manifesting Cat's ongoing Claude-assisted build is described above but excluded from these published-article counts.</p>
+</section>
+
+<section aria-labelledby="by-project">
+<h2 id="by-project">Receipts by project and story</h2>
+<ul class="receipts-reading">
+<li><a href="/journal/workout-challenge-bot/#bot-receipts-heading">Fitness &amp; Accountability Challenge Bot</a><time datetime="2026-11-18">Nov 18, 2026 · Claude and technical stack</time></li>
+<li><a href="/journal/clarkos-release/">Clarkos Is Ready.</a><time datetime="2026-11-18">Nov 18, 2026 · Claude, ChatGPT, Gemini, Granola, and audio experiments</time></li>
+<li><a href="/journal/six-weeks-already-playable/">I Gave Myself Six Weeks to Build an App.</a><time datetime="2026-11-05">Nov 5, 2026 · App development, editorial collaboration, and audio experiments</time></li>
+<li><a href="/journal/christmas-tradition/">Can AI Help Me Save a 30-Year-Old Christmas Tradition?</a><time datetime="2026-11-04">Nov 4, 2026 · Initial tool record</time></li>
+</ul>
+</section>
+<section class="receipts-resources" aria-labelledby="what-next"><h2 id="what-next">Still experimenting.</h2><p>This page will evolve as I build and learn. The most useful receipts aren't lists of logos; they're the decisions, feedback, costs, false starts, and actual outcomes behind each project.</p><p><a href="/journal/">Explore the projects →</a></p></section>
+</main>
+<footer class="wrap footer"><span>© 2026 JC/A Studio · An independent space by Jenna Clark</span><span><a href="/about/">About</a> · <a href="/about/#contact">Contact</a></span></footer>
+</body></html>
