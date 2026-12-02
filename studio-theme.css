@@ -166,3 +166,11 @@ body,.edition{background:var(--studio-cream)!important;color:var(--ink)!importan
 .edition .ed-nav .studio-pill-link:hover{background:var(--studio-forest)!important;color:#fff!important}
 .edition .studio-hero-kicker{font-size:11px!important;line-height:1.6!important;letter-spacing:.16em!important;font-weight:800!important;color:var(--studio-forest)!important;margin:0 0 13px!important}
 @media(max-width:750px){.studio-hero-art{min-height:240px;max-height:300px}.studio-build-image{height:175px}.studio-manifesting-cat{font-size:92px}}
+
+/* Long-form story pages stay readable and consistent with the editorial identity. */
+.story-heading h1,.bot-hero h1,.draft-hero h1,.article-header h1,.story-body h2,.article-body h2,.project-hero h1{
+  font-family:var(--serif)!important;letter-spacing:-.045em!important;color:var(--studio-forest)!important
+}
+.story-heading .eyebrow,.bot-hero .eyebrow,.article-header .eyebrow{color:var(--studio-aubergine)!important}
+.story-receipts,.receipts-panel,.bot-gallery{border-color:var(--rule)}
+.mast .nav a:hover{color:var(--studio-aubergine)!important}
