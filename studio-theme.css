@@ -388,3 +388,7 @@ body,.edition{background:var(--studio-cream)!important;color:var(--ink)!importan
 .studio-footer-foot{border-top:1px solid #547060;padding-top:17px;color:#C5D7C9;font:400 12px/1.5 var(--sans)}
 @media(max-width:800px){.project-editorial-row{grid-template-columns:1fr}.project-editorial-journal{padding-top:0}.studio-footer-content{grid-template-columns:1fr 1fr}.studio-footer-intro{grid-column:1/-1}}
 @media(max-width:550px){.projects-editorial .project-list-heading{width:calc(100% - 36px)}.project-editorial-journal li{grid-template-columns:65px 1fr;gap:12px}.studio-site-footer .studio-footer-wrap{width:calc(100% - 36px)}.studio-footer-content{grid-template-columns:1fr 1fr;gap:20px}}
+
+/* Give the personal thesis a distinct, readable place under the About introduction. */
+.about-page .about-intersection{font:500 clamp(16px,1.65vw,21px)/1.48 var(--sans);color:#204B3A;max-width:590px;margin:15px 0 0}
+@media(max-width:650px){.about-page .about-intersection{font-size:15px;line-height:1.5;margin-top:11px}}
