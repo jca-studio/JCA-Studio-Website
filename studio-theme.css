@@ -156,3 +156,13 @@ body,.edition{background:var(--studio-cream)!important;color:var(--ink)!importan
  .nav{gap:18px!important;flex-wrap:wrap}
 }
 @media(prefers-reduced-motion:reduce){.studio-build-image img{transition:none}}
+
+/* Existing approved art stays real; the wizard-cat tile is a placeholder graphic. */
+.studio-manifesting-image{display:grid;place-items:center;background:radial-gradient(circle at 20% 30%,var(--studio-citron) 0 17%,transparent 17.5%),linear-gradient(135deg,#F7DFEA,var(--studio-blush) 53%,#EED3E2)!important}
+.studio-manifesting-image:before{content:'';width:90%;height:80%;position:absolute;inset:auto auto -19% -8%;border-radius:50%;background:var(--studio-aubergine);opacity:.89}
+.studio-manifesting-cat{position:relative;z-index:1;font-size:110px;filter:grayscale(1) contrast(1.25);line-height:1;transform:translateY(8px)}
+.studio-manifesting-mark{position:absolute;right:14%;top:20%;font-size:48px;color:var(--studio-citron);z-index:1}
+.edition .ed-nav .studio-pill-link{color:var(--ink)!important;background:var(--studio-citron)!important;font-weight:800!important;padding:12px 20px!important}
+.edition .ed-nav .studio-pill-link:hover{background:var(--studio-forest)!important;color:#fff!important}
+.edition .studio-hero-kicker{font-size:11px!important;line-height:1.6!important;letter-spacing:.16em!important;font-weight:800!important;color:var(--studio-forest)!important;margin:0 0 13px!important}
+@media(max-width:750px){.studio-hero-art{min-height:240px;max-height:300px}.studio-build-image{height:175px}.studio-manifesting-cat{font-size:92px}}
