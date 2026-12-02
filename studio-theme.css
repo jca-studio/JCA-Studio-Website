@@ -439,7 +439,7 @@ body,.edition{background:var(--studio-cream)!important;color:var(--ink)!importan
 .about-page .about-lower-grid .about-affiliations{margin:0!important;padding:21px 24px 18px!important;border-radius:14px}
 .about-page .about-lower-grid .about-affiliations-heading{display:block;margin:0 0 16px}
 .about-page .about-lower-grid .about-affiliations-heading h2{font-size:clamp(23px,2.2vw,29px)!important;margin:0!important}
-.about-page .about-lower-grid .about-affiliations-heading p{display:none}
+.about-page .about-lower-grid .about-affiliations-heading p{display:block;font:400 12px/1.5 var(--sans);max-width:none;color:#545E54;margin:7px 0 0}
 .about-page .about-lower-grid .about-affiliations-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
 .about-page .about-lower-grid .about-affiliations-group h3{font-size:12px!important;line-height:1.4;margin:0 0 8px}
 .about-page .about-lower-grid .about-affiliations-group li{gap:4px;padding:9px 0}
