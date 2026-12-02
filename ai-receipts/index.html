@@ -45,59 +45,104 @@
 .receipts-resources a{color:#D6F052;text-decoration:underline;text-underline-offset:3px}
 @media(max-width:700px){.receipts-index{padding-top:26px}.receipts-feature,.receipts-grid{grid-template-columns:1fr}.receipts-index section{margin-top:24px;padding-top:25px}.receipts-feature{gap:14px}}
 </style>
-</head>
+<style>
+.studio-receipts-page{max-width:1150px;padding-top:28px}
+.studio-receipts-page .receipts-hero{padding:20px 0 17px;max-width:930px}
+.studio-receipts-page .receipts-hero h1{font:800 clamp(50px,6.5vw,86px)/1.05 var(--sans);letter-spacing:-.08em;color:#191A1D}
+.studio-receipts-page .receipts-hero .intro{font:600 clamp(21px,2.4vw,30px)/1.35 var(--sans);color:#191A1D}
+.studio-receipts-page .receipts-hero .note{font-size:16px;max-width:790px}
+.studio-receipts-page .receipts-section-label{display:block;color:#31503E;letter-spacing:.12em;font:800 11px/1.4 var(--sans);margin-bottom:14px}
+.studio-receipts-page section{padding-top:34px}
+.studio-receipts-page h2{font:750 clamp(27px,3vw,39px)/1.16 var(--sans);letter-spacing:-.05em;color:#191A1D}
+.studio-receipts-page h3{font-family:var(--sans)}
+.studio-receipts-page .receipts-principles{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(20px,5vw,70px)}
+.studio-receipts-page .receipts-principles-body p{font-size:16px;line-height:1.65;margin:0 0 16px}
+.studio-receipts-page .receipts-truth{background:#E0EDFF;padding:19px 22px;border-radius:14px}
+.studio-receipts-page .receipts-section-heading{display:flex;align-items:end;justify-content:space-between;gap:25px}
+.studio-receipts-page .receipts-section-heading p{max-width:290px;font:400 13px/1.55 var(--sans);color:var(--soft)}
+.studio-receipts-page .receipts-card{border-radius:18px;padding:25px;background:#FFFCFA}
+.studio-receipts-page .receipts-card:nth-child(2){background:#FBE6F1}
+.studio-receipts-page .receipts-card:nth-child(3){background:#E5EFFC}
+.studio-receipts-page .receipts-card:nth-child(4){background:#ECF3E3}
+.studio-receipts-page .receipts-card:nth-child(5){background:#FFF0E3}
+.studio-receipts-page .receipts-card:nth-child(6){background:#F4EEFA}
+.studio-receipts-page .receipts-chip{background:#D6F052;color:#1C201B}
+.studio-receipts-page .receipts-card h3{font-size:25px;letter-spacing:-.045em}
+.studio-receipts-page .receipts-card p{font-size:14px;color:#35343B}
+.studio-receipts-page .receipts-card-links{display:flex;gap:9px;flex-wrap:wrap;margin-top:20px}
+.studio-receipts-page .receipts-card-links a,.studio-receipts-page .receipts-card-links span{font:700 11px/1.4 var(--sans);border:1px solid #C9C4C5;padding:6px 10px;border-radius:99px;color:#282830;text-decoration:none}
+.studio-receipts-page .receipts-card-links a:hover{background:#D6F052;border-color:#D6F052}
+.studio-receipts-page .receipts-workflow{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.studio-receipts-page .receipts-workflow>div{padding:18px;border-top:3px solid #204B3A;background:#F1EEE8}
+.studio-receipts-page .receipts-workflow>div:nth-child(2){border-color:#3654D7}
+.studio-receipts-page .receipts-workflow>div:nth-child(3){border-color:#C84A86}
+.studio-receipts-page .receipts-workflow>div:nth-child(4){border-color:#D29C1E}
+.studio-receipts-page .receipts-workflow span{font:800 11px var(--sans);color:#6B3C65}
+.studio-receipts-page .receipts-workflow h3{margin:9px 0;font:750 19px var(--sans)}
+.studio-receipts-page .receipts-workflow p{margin:0;font-size:13px;line-height:1.55}
+.studio-receipts-page .receipts-disclaimer{font-size:12px;color:var(--soft);margin:13px 0 0}
+.studio-receipts-page .receipts-use-note{max-width:910px;border-left:5px solid #D6F052;background:#F8F5EB;padding:20px 26px}
+.studio-receipts-page .receipts-use-note p{font:400 15px/1.65 var(--sans);margin:0 0 13px}
+.studio-receipts-page .receipts-use-note p:last-child{margin-bottom:0}
+.studio-receipts-page .receipts-reading{max-width:850px}
+.studio-receipts-page .receipts-bottom{margin-top:39px;background:#204B3A;border-radius:20px;padding:30px 33px;color:white}
+.studio-receipts-page .receipts-bottom h2{color:white;margin:0 0 11px}
+.studio-receipts-page .receipts-bottom p{max-width:670px;font:400 15px/1.6 var(--sans);color:#EAF2E9}
+.studio-receipts-page .receipts-bottom a{color:#D6F052;font-weight:800;text-decoration:none}
+@media(max-width:720px){.studio-receipts-page .receipts-principles,.studio-receipts-page .receipts-workflow{grid-template-columns:1fr 1fr}.studio-receipts-page .receipts-section-heading{display:block}.studio-receipts-page .receipts-section-heading p{max-width:650px}.studio-receipts-page .receipts-hero{padding-top:0}}
+@media(max-width:490px){.studio-receipts-page .receipts-principles,.studio-receipts-page .receipts-workflow{grid-template-columns:1fr}}
+</style></head>
 <body>
 <header class="mast"><div class="wrap mast-inner">
 <a href="/" class="logo" aria-label="JC/A Studio home"><span class="studio-wordmark">J<span class="studio-slash">/</span>CA <span class="studio-name">Studio</span></span></a>
 <nav class="nav" aria-label="Main navigation"><a href="/journal/">Projects</a><a href="/about/">About</a><a href="/about/#contact">Contact</a></nav>
 </div></header>
-<main class="wrap receipts-index">
-<div class="eyebrow">A transparent working record</div>
-<h1>AI Receipts<span class="dot">.</span></h1>
-<p class="intro">The real tools behind the things I build, write, and test—and what still comes down to human decisions.</p>
-<p class="note">I'm not interested in pretending every tool is AI, or that using a tool is the same as getting a result. This is an evolving record of where AI assisted, where the rest of the stack fits in, and how I work across tools.</p>
-
-<section aria-labelledby="approach">
-<h2 id="approach">How I work with AI</h2>
-<div class="receipts-feature"><div><p>I use different models for different parts of the process: <strong>Claude</strong> for technical integration and development, <strong>ChatGPT</strong> for editing, design, and website work, and <strong>Gemini</strong> for idea exploration and challenging assumptions. I use <strong>Granola</strong> to capture notes and feedback. The tools help me move from an idea to something usable; I still choose the problems, make tradeoffs, test the experience, and decide what belongs in the final product.</p></div><aside class="receipts-distinction"><strong>One important distinction</strong><p>These are AI-assisted builds. The bots don't necessarily call an AI model when someone uses them. Python, Discord, GitHub, Railway, Firebase, and Vercel are supporting technologies—not AI models.</p></aside></div>
+<main class="wrap receipts-index studio-receipts-page">
+<div class="receipts-hero">
+ <div class="eyebrow">How I build with AI</div>
+ <h1>AI Receipts<span class="dot">.</span></h1>
+ <p class="intro">AI is useful when it helps solve a real problem—not when it's the point of the story.</p>
+ <p class="note">This is my running record of the tools I use, how they fit together, and where my own judgment, testing, and collaboration with other people matter most. I share it because I believe transparency helps people build practical AI literacy.</p>
+</div>
+<section class="receipts-principles" aria-labelledby="approach">
+ <div><span class="receipts-section-label">01 / MY APPROACH</span><h2 id="approach">Start with people.<br>Use the right tools.<br>Show the work.</h2></div>
+ <div class="receipts-principles-body">
+  <p>I start with a problem or an idea. AI helps me explore possibilities, make things tangible, and iterate quickly—but it doesn't replace deciding what's worth building or learning from the people who use it.</p>
+  <p>I often move between tools rather than asking one model to do everything: Gemini to explore alternatives, ChatGPT to shape writing and design, and Claude to help with development and integration. Granola helps me capture feedback along the way. The exact mix changes by project.</p>
+  <p class="receipts-truth"><strong>The distinction:</strong> Most of these are <em>AI-assisted builds</em>. That doesn't mean the finished app is powered by AI at runtime. I distinguish AI assistance from the software, databases, and hosting that keep a project running.</p>
+ </div>
 </section>
-
 <section aria-labelledby="tools">
-<h2 id="tools">Tools in the workflow</h2>
-<div class="receipts-grid">
-<article class="receipts-card"><span class="receipts-chip">AI assistant</span><h3>Claude</h3><p>Product logic, development, technical integration, testing, troubleshooting, and deployment guidance. Also used to build Manifesting Cat, whose case study is in progress.</p></article>
-<article class="receipts-card"><span class="receipts-chip">AI assistant</span><h3>ChatGPT</h3><p>Editorial planning, writing and editing, design exploration, website implementation, and review of positioning and structure.</p></article>
-<article class="receipts-card"><span class="receipts-chip">AI assistant</span><h3>Gemini</h3><p>Brainstorming, alternative angles, challenging assumptions, and thought partnership.</p></article>
-<article class="receipts-card"><span class="receipts-chip secondary">AI-assisted notes</span><h3>Granola</h3><p>Transcription, note-taking, and collecting and organizing feedback.</p></article>
-<article class="receipts-card"><span class="receipts-chip secondary">Audio experiments</span><h3>AI Voice Generator &amp; HeyGen</h3><p>Experiments with narrated article versions and voice selection. These are exploratory uses, not claims of a finished audio product.</p></article>
-<article class="receipts-card"><span class="receipts-chip secondary">Supporting infrastructure</span><h3>Not AI models</h3><p>Discord, Python/discord.py, SQLite, GitHub, Railway, Firebase, and Vercel provide the code, platform, data, and deployment infrastructure for different projects.</p></article>
-</div>
+ <div class="receipts-section-heading"><div><span class="receipts-section-label">02 / THE TOOLKIT</span><h2 id="tools">The tools I actually use.</h2></div><p>What each helps with, based on work I've documented—not a list of endorsements or paid partnerships.</p></div>
+ <div class="receipts-grid">
+  <article class="receipts-card"><span class="receipts-chip">AI · Development</span><h3>Claude</h3><p>Designing product rules and flows, developing and debugging code, testing, and technical integration. Used for Clarkos, the Fitness &amp; Accountability Challenge Bot, and Manifesting Cat.</p><div class="receipts-card-links"><a href="/journal/six-weeks-already-playable/">Clarkos</a><a href="/journal/workout-challenge-bot/">Fitness bot</a><span>Manifesting Cat · case study underway</span></div></article>
+  <article class="receipts-card"><span class="receipts-chip">AI · Editorial &amp; design</span><h3>ChatGPT</h3><p>Editing, thinking through site structure and visual design, revising content, and helping implement the JC/A Studio website. Used in the Clarkos build journal and site work.</p><div class="receipts-card-links"><a href="/journal/christmas-tradition/">Writing</a><a href="/journal/clarkos-release/">Clarkos release</a></div></article>
+  <article class="receipts-card"><span class="receipts-chip">AI · Exploration</span><h3>Gemini</h3><p>Brainstorming, pressure-testing assumptions, and exploring alternative directions before making decisions. Documented in the Clarkos writing process.</p><div class="receipts-card-links"><a href="/journal/six-weeks-already-playable/">Clarkos build journal</a></div></article>
+  <article class="receipts-card"><span class="receipts-chip">AI · Notes &amp; feedback</span><h3>Granola</h3><p>Meeting notes, transcription, and collecting reactions and feedback to inform writing and iteration.</p><div class="receipts-card-links"><a href="/journal/clarkos-release/">Clarkos release</a></div></article>
+  <article class="receipts-card"><span class="receipts-chip">AI · Audio experiments</span><h3>AI Voice Generator &amp; HeyGen</h3><p>Exploring narrated article formats and different voices. These were experiments, not claims that the apps have built-in voice features.</p><div class="receipts-card-links"><a href="/journal/six-weeks-already-playable/">Article experiment</a></div></article>
+  <article class="receipts-card receipts-stack"><span class="receipts-chip secondary">The supporting stack</span><h3>Not AI models</h3><p>Python and discord.py, Discord, SQLite, GitHub, Railway, Firebase, and Vercel support coding, community interactions, storage, version control, and deployment across different projects.</p><div class="receipts-card-links"><a href="/journal/workout-challenge-bot/">Fitness bot stack</a><a href="/journal/six-weeks-already-playable/">Clarkos stack</a></div></article>
+ </div>
 </section>
-
-<section aria-labelledby="usage">
-<h2 id="usage">What the documented receipts show</h2>
-<p class="note">These counts show <strong>how many of the four published build-journal articles mention each AI tool</strong>. They do <em>not</em> measure hours, prompts, cost, quality, or the actual share of work completed by a tool. I'll add real usage ratios only when I have a consistent basis for measuring them.</p>
-<div class="receipts-bars" role="img" aria-label="AI tool mentions across four published build articles: Claude four, ChatGPT three, Gemini three, Granola two, AI Voice Generator two, HeyGen two.">
-<div class="receipts-bar"><div class="receipts-bar-header"><span>Claude</span><span>4 of 4 articles</span></div><div class="receipts-bar-track"><span style="width:100%"></span></div></div>
-<div class="receipts-bar"><div class="receipts-bar-header"><span>ChatGPT</span><span>3 of 4 articles</span></div><div class="receipts-bar-track"><span style="width:75%"></span></div></div>
-<div class="receipts-bar"><div class="receipts-bar-header"><span>Gemini</span><span>3 of 4 articles</span></div><div class="receipts-bar-track"><span style="width:75%"></span></div></div>
-<div class="receipts-bar"><div class="receipts-bar-header"><span>Granola</span><span>2 of 4 articles</span></div><div class="receipts-bar-track"><span style="width:50%"></span></div></div>
-<div class="receipts-bar"><div class="receipts-bar-header"><span>AI Voice Generator</span><span>2 of 4 articles</span></div><div class="receipts-bar-track"><span style="width:50%"></span></div></div>
-<div class="receipts-bar"><div class="receipts-bar-header"><span>HeyGen</span><span>2 of 4 articles</span></div><div class="receipts-bar-track"><span style="width:50%"></span></div></div>
-</div>
-<p class="receipts-meta">Source: four published build-journal articles from November 4–18, 2026. Manifesting Cat's ongoing Claude-assisted build is described above but excluded from these published-article counts.</p>
+<section aria-labelledby="workflow">
+ <span class="receipts-section-label">03 / HOW THEY WORK TOGETHER</span>
+ <h2 id="workflow">From question to working experiment.</h2>
+ <div class="receipts-workflow"><div><span>01</span><h3>Understand</h3><p>Identify a real need, listen, collect feedback, and decide what success could look like.</p></div><div><span>02</span><h3>Explore</h3><p>Use models as thought partners to challenge an idea and find options.</p></div><div><span>03</span><h3>Build</h3><p>Prototype with AI assistance, test the real experience, and fix what doesn't work.</p></div><div><span>04</span><h3>Share</h3><p>Document decisions, tools, tradeoffs, and what actually happened.</p></div></div>
+ <p class="receipts-disclaimer">This describes my working approach, not a fixed sequence or a claim that each listed tool is used in every project.</p>
 </section>
-
+<section aria-labelledby="evidence">
+ <span class="receipts-section-label">04 / USAGE &amp; TRANSPARENCY</span><h2 id="evidence">What I'm measuring—and what I'm not.</h2>
+ <div class="receipts-use-note"><p>I want to share how often I use tools and how that evolves. I haven't yet collected comparable usage data across providers, so I'm not publishing invented percentages or turning article mentions into a misleading usage chart.</p><p>For now, each project's AI Receipts record the actual tools and contributions. As I gather consistent data, I'll add meaningful comparisons such as usage frequency, cost, time, and what kinds of tasks each tool helps with.</p></div>
+</section>
 <section aria-labelledby="by-project">
-<h2 id="by-project">Receipts by project and story</h2>
-<ul class="receipts-reading">
-<li><a href="/journal/workout-challenge-bot/#bot-receipts-heading">Fitness &amp; Accountability Challenge Bot</a><time datetime="2026-11-18">Nov 18, 2026 · Claude and technical stack</time></li>
-<li><a href="/journal/clarkos-release/">Clarkos Is Ready.</a><time datetime="2026-11-18">Nov 18, 2026 · Claude, ChatGPT, Gemini, Granola, and audio experiments</time></li>
-<li><a href="/journal/six-weeks-already-playable/">I Gave Myself Six Weeks to Build an App.</a><time datetime="2026-11-05">Nov 5, 2026 · App development, editorial collaboration, and audio experiments</time></li>
-<li><a href="/journal/christmas-tradition/">Can AI Help Me Save a 30-Year-Old Christmas Tradition?</a><time datetime="2026-11-04">Nov 4, 2026 · Initial tool record</time></li>
-</ul>
+ <span class="receipts-section-label">05 / THE SOURCE MATERIAL</span><h2 id="by-project">Receipts in the build journals.</h2>
+ <ul class="receipts-reading">
+  <li><a href="/journal/workout-challenge-bot/#bot-receipts-heading">Fitness &amp; Accountability Challenge Bot</a><time datetime="2026-11-18">Nov 18, 2026 · Claude, Discord, Python, SQLite, GitHub, Railway</time></li>
+  <li><a href="/journal/clarkos-release/#launch-receipts-heading">Clarkos Is Ready.</a><time datetime="2026-11-18">Nov 18, 2026 · Claude, ChatGPT, Gemini, Granola, audio experiments</time></li>
+  <li><a href="/journal/six-weeks-already-playable/">I Gave Myself Six Weeks to Build an App.</a><time datetime="2026-11-05">Nov 5, 2026 · Development, writing, voice experiments, and infrastructure</time></li>
+  <li><a href="/journal/christmas-tradition/">Can AI Help Me Save a 30-Year-Old Christmas Tradition?</a><time datetime="2026-11-04">Nov 4, 2026 · First documented AI Receipts</time></li>
+ </ul>
 </section>
-<section class="receipts-resources" aria-labelledby="what-next"><h2 id="what-next">Still experimenting.</h2><p>This page will evolve as I build and learn. The most useful receipts aren't lists of logos; they're the decisions, feedback, costs, false starts, and actual outcomes behind each project.</p><p><a href="/journal/">Explore the projects →</a></p></section>
+<div class="receipts-bottom"><h2>Curiosity, with receipts.</h2><p>Technology is most interesting to me when it helps people do something useful, work better, or connect with one another. The experiments continue.</p><a href="/journal/">Explore the projects →</a></div>
 </main>
 <footer class="wrap footer"><span>© 2026 JC/A Studio · An independent space by Jenna Clark</span><span><a href="/about/">About</a> · <a href="/about/#contact">Contact</a></span></footer>
 </body></html>
