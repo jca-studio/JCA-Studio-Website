@@ -1,4 +1,4 @@
-/* JC/A Studio — expressive editorial treatment, draft v1
+/* J/CA Studio — expressive editorial treatment, draft v1
    Forest, citron, aubergine, pink and ice, grounded by alabaster.
    One shared visual system; the projects keep their own personalities. */
 @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Fraunces:opsz,wght,SOFT,WONK@9..144,400,0,0;9..144,600,0,0;9..144,700,0,0&display=swap');
@@ -178,7 +178,7 @@ body,.edition{background:var(--studio-cream)!important;color:var(--ink)!importan
 /* Ensure hero overline remains an overline instead of inheriting the intro paragraph scale. */
 .edition .ed-intro p.studio-hero-kicker{font-size:11px!important;font-weight:800!important;letter-spacing:.16em!important;line-height:1.6!important;text-transform:uppercase!important;color:var(--studio-forest)!important;margin:0 0 13px!important}
 
-/* Iteration: restore JC/A's playful original color personality.
+/* Iteration: restore J/CA's playful original color personality.
    Preserve the approved editorial layout and actual project imagery. */
 :root,body,.edition{
  --paper:#F9F8F5;--ink:#24232B;--soft:#625F68;--rule:#E9E4E3;
