@@ -426,3 +426,24 @@ body,.edition{background:var(--studio-cream)!important;color:var(--ink)!importan
 .about-affiliations-group li a:hover{color:#3654D7;text-decoration:underline;text-underline-offset:3px}
 .about-affiliations-group li span{font:400 12px/1.55 var(--sans);color:#5B655D}
 @media(max-width:700px){.about-affiliations-heading{display:block}.about-affiliations-heading p{margin-top:9px}.about-affiliations-grid{grid-template-columns:1fr;gap:14px}}
+
+/* Side-by-side About philosophy and affiliations; stack cleanly on mobile. */
+.about-page .about-lower-grid{display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);gap:clamp(26px,4vw,55px);align-items:start;border-top:1px solid var(--rule);margin-top:32px;padding-top:24px}
+.about-page .about-lower-grid .about-approach{border:0!important;margin:0!important;padding:0!important}
+.about-page .about-lower-grid .about-approach h2{margin:3px 0 14px!important;font-size:clamp(24px,2.5vw,34px)!important}
+.about-page .about-lower-grid .about-approach-grid{display:grid!important;grid-template-columns:1fr!important;gap:0!important}
+.about-page .about-lower-grid .about-approach-grid>div{padding:10px 0 12px;border-bottom:1px solid #E4E2DD}
+.about-page .about-lower-grid .about-approach-grid>div:last-child{border-bottom:0}
+.about-page .about-lower-grid .about-approach-grid h3{font-size:17px!important;margin:0 0 5px!important}
+.about-page .about-lower-grid .about-approach-grid p{font-size:13px!important;line-height:1.5!important;margin:0!important}
+.about-page .about-lower-grid .about-affiliations{margin:0!important;padding:21px 24px 18px!important;border-radius:14px}
+.about-page .about-lower-grid .about-affiliations-heading{display:block;margin:0 0 16px}
+.about-page .about-lower-grid .about-affiliations-heading h2{font-size:clamp(23px,2.2vw,29px)!important;margin:0!important}
+.about-page .about-lower-grid .about-affiliations-heading p{display:none}
+.about-page .about-lower-grid .about-affiliations-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.about-page .about-lower-grid .about-affiliations-group h3{font-size:12px!important;line-height:1.4;margin:0 0 8px}
+.about-page .about-lower-grid .about-affiliations-group li{gap:4px;padding:9px 0}
+.about-page .about-lower-grid .about-affiliations-group li a{font-size:14px!important}
+.about-page .about-lower-grid .about-affiliations-group li span{font-size:11px!important;line-height:1.45}
+@media(max-width:800px){.about-page .about-lower-grid{grid-template-columns:1fr;gap:24px}.about-page .about-lower-grid .about-affiliations{max-width:none}}
+@media(max-width:480px){.about-page .about-lower-grid .about-affiliations-grid{grid-template-columns:1fr;gap:10px}}
