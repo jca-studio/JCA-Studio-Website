@@ -392,3 +392,19 @@ body,.edition{background:var(--studio-cream)!important;color:var(--ink)!importan
 /* Give the personal thesis a distinct, readable place under the About introduction. */
 .about-page .about-intersection{font:500 clamp(16px,1.65vw,21px)/1.48 var(--sans);color:#204B3A;max-width:590px;margin:15px 0 0}
 @media(max-width:650px){.about-page .about-intersection{font-size:15px;line-height:1.5;margin-top:11px}}
+
+/* Final About editorial rhythm: one clear intro, one grounded story, three principles. */
+.about-page{max-width:1150px;padding-bottom:38px!important}
+.about-page .about-intro-layout{padding-bottom:30px!important;align-items:center}
+.about-page .about-intro-layout .about-deck{margin-bottom:13px!important;max-width:710px!important}
+.about-page .about-personal-line{font-family:var(--sans)!important;font-size:clamp(17px,1.65vw,22px)!important;font-weight:650!important;letter-spacing:-.025em;color:#204B3A!important}
+.about-page .about-body{border-top:1px solid var(--rule)!important;padding-top:25px!important;gap:clamp(20px,4vw,60px)!important;grid-template-columns:minmax(140px,.4fr) minmax(0,1fr)!important}
+.about-page .about-copy{max-width:790px}
+.about-page .about-copy p{margin:0 0 15px!important;font-size:clamp(15px,1.32vw,18px)!important;line-height:1.63!important;color:#3E4145!important}
+.about-page .about-copy p:last-child{margin-bottom:0!important}
+.about-page .about-approach{margin-top:29px!important;padding-top:21px!important}
+.about-page .about-approach h2{font-family:var(--sans)!important;font-weight:750!important;margin:7px 0 20px!important}
+.about-page .about-approach-grid h3{font-family:var(--sans)!important;font-size:clamp(18px,1.7vw,22px)!important;font-weight:750!important}
+.about-page .about-approach-grid p{font-size:14px;line-height:1.6}
+.about-page .about-credentials{margin-top:24px!important}
+@media(max-width:690px){.about-page .about-body{grid-template-columns:1fr!important;gap:12px!important}.about-page .about-intro-layout{padding-bottom:22px!important}}
