@@ -6,7 +6,7 @@
 <meta name="theme-color" content="#F8F8F6">
 <link rel="stylesheet" href="/styles.css">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-<title>Workout Challenge for Discord | JCA Studio</title>
+<title>Fitness & Accountability Challenge Bot | JCA Studio</title>
 <meta name="description" content="Run fitness and accountability challenges where your group already hangs out. Goals, mini missions, check-ins, team competitions, reminders and leaderboards—all inside Discord.">
 <link rel="canonical" href="https://www.jca-studio.com/workout-challenge/">
 <meta property="og:type" content="website">
@@ -69,6 +69,23 @@
 .landing-bottom{padding:32px clamp(20px,4vw,43px)}
 @media(max-width:850px){.landing-hero{padding:32px 0 42px}}
 @media(max-width:550px){.landing-section{padding:34px 0}.landing-grid{gap:10px}}
+
+/* Landing revision: concise explanation and in-page illustrative gallery */
+.landing .landing-hero .landing-actions{gap:10px}
+.landing-button--outline{background:transparent;border:1.5px solid var(--blue);color:var(--blue)!important}
+.landing-button--outline:hover{background:#eef1ff}
+.landing-feature:last-child{background:#fff0f7;border-color:#f0b2d1}
+.landing-feature .heart-symbol{color:#dd3d87;font-size:30px}
+.landing-gallery{display:grid;grid-template-columns:40px minmax(0,1fr) 40px;gap:14px;align-items:center;max-width:880px;margin:auto}
+.landing-gallery-control{width:40px;height:40px;border:1px solid #cfcbd3;border-radius:50%;background:#fff;color:var(--ink);font-size:19px;cursor:pointer}
+.landing-gallery-control:hover{border-color:var(--blue);color:var(--blue)}
+.landing-gallery-frame{min-width:0}
+.landing-gallery-slide[hidden]{display:none!important}
+.landing-gallery-slide{margin:0;text-align:center}
+.landing-gallery-slide img{display:block;max-width:100%;width:auto;max-height:420px;height:auto;margin:auto;object-fit:contain;border-radius:10px;background:#f4f2f6}
+.landing-gallery-slide figcaption{font-size:14px;margin-top:11px;font-weight:700}
+.landing-gallery-count,.landing-gallery-note{text-align:center;color:var(--soft);font-size:12px;margin:10px auto}
+@media(max-width:550px){.landing-gallery{grid-template-columns:32px minmax(0,1fr) 32px;gap:6px}.landing-gallery-control{width:32px;height:32px}.landing-gallery-slide img{max-height:340px}.landing-hero .landing-actions .landing-button{width:100%}}
 </style>
 </head>
 <body>
@@ -78,32 +95,28 @@
 <div><div class="eyebrow">Fitness &amp; Accountability Challenge Bot · Discord</div>
 <h1><span class="landing-headline-line">Big goals. Small check-ins.</span><span class="landing-headline-line">A whole lot of hype<span class="dot">.</span></span></h1>
 <p class="lead">Make fitness and accountability a group thing. Set goals, check in, tackle mini missions, and compete together—all inside Discord.</p>
-<div class="landing-actions"><a class="landing-button" href="https://discord.com/oauth2/authorize?client_id=1572338408179638483" target="_blank" rel="noopener noreferrer">Add to Discord</a><a class="secondary" href="#how-it-works">See how it works ↓</a></div>
-<p class="landing-note">Free to use for now. You'll need permission to add apps to your Discord server. Installation and first-time setup on a brand-new server are still being verified.</p>
+<div class="landing-actions"><a class="landing-button landing-button--outline" href="#how-it-works">See how it works</a><a class="landing-button" href="https://discord.com/oauth2/authorize?client_id=1572338408179638483" target="_blank" rel="noopener noreferrer">Add to Discord</a></div>
+<p class="landing-note">You’ll need permission to add apps to your Discord server.</p>
 </div>
 <img src="/assets/chihuahua-workout-bot-website-art.webp" alt="Cheerful Chihuahua fitness mascot lifting a dumbbell beside a playful chat and checklist illustration" width="1402" height="1122" fetchpriority="high">
 </section>
-<section class="wrap landing-section" aria-labelledby="features-title"><div class="landing-kicker">How it works</div><h2 id="features-title">Your challenge, all in one place.</h2>
+<section class="wrap landing-section" aria-labelledby="features-title"><div class="landing-kicker">What it is</div><h2 id="features-title">A fitness and accountability challenge, all in one place in your Discord server.</h2>
 <div class="landing-grid">
 <div class="landing-feature"><span class="symbol" aria-hidden="true">◎</span><h3>Goals that fit your life</h3><p>Set three weekly goals that fit your life.</p></div>
 <div class="landing-feature"><span class="symbol" aria-hidden="true">✓</span><h3>Easy check-ins</h3><p>Log progress with optional photo proof and earn partial credit.</p></div>
-<div class="landing-feature"><span class="symbol" aria-hidden="true">✦</span><h3>Daily mini missions</h3><p>Small daily prompts keep things fresh and earn extra points.</p></div>
-<div class="landing-feature"><span class="symbol" aria-hidden="true">♢</span><h3>Teams or solo</h3><p>Compete individually or in teams, with standings for both.</p></div>
-<div class="landing-feature"><span class="symbol" aria-hidden="true">↗</span><h3>Standings without spreadsheets</h3><p>Get reminders, roundups, standings, and winner recognition.</p></div>
-<div class="landing-feature"><span class="symbol" aria-hidden="true">♡</span><h3>Built for real communities</h3><p>Keep everything in your existing Discord community.</p></div>
+<div class="landing-feature"><span class="symbol" aria-hidden="true">✦</span><h3>Participate in daily mini missions</h3><p>Small daily prompts keep things fresh and earn extra points.</p></div>
+<div class="landing-feature"><span class="symbol" aria-hidden="true">♢</span><h3>Solo or team challenges</h3><p>Compete individually or in teams, with standings for both.</p></div>
+<div class="landing-feature"><span class="symbol" aria-hidden="true">↗</span><h3>Reminders, standings &amp; winners</h3><p>Get reminders, roundups, standings, and winner recognition.</p></div>
+<div class="landing-feature"><span class="symbol heart-symbol" aria-hidden="true">♡</span><h3>Built for real communities</h3><p>Keep everything in your existing Discord community.</p></div>
 </div></section>
-<section class="wrap landing-section" id="how-it-works" aria-labelledby="how-title"><div class="landing-kicker">Getting started</div><h2 id="how-title">Start in three steps.</h2>
+<section class="wrap landing-section" id="how-it-works" aria-labelledby="how-title"><div class="landing-kicker">How to get started</div><h2 id="how-title">Three simple steps.</h2>
 <div class="landing-steps">
 <div class="landing-step"><span class="number">01 / INSTALL</span><h3>Invite the bot</h3><p>Add the bot to a Discord server you manage.</p></div>
 <div class="landing-step"><span class="number">02 / SET UP</span><h3>Choose your channels</h3><p>Use <code>/setup</code> to choose channels, then check <code>/settings view</code>.</p></div>
 <div class="landing-step"><span class="number">03 / PLAY</span><h3>Open a challenge</h3><p>Run <code>/challenge open</code> to start sign-ups and invite your group.</p></div>
 </div></section>
-<section class="wrap landing-section" aria-labelledby="preview-title"><div class="landing-kicker">A peek inside</div><h2 id="preview-title">Here's how the experience works.</h2>
-<div class="landing-visual">
-<figure><img src="/bot-morning-roundup.png" alt="Illustration of a Discord challenge roundup with standings and goal progress" width="900" height="900" loading="lazy"><figcaption>Illustrative roundup preview; replace with a verified, anonymized live-server screenshot before wider promotion.</figcaption></figure>
-<div class="visual-text"><h3 style="font-size:clamp(24px,3vw,36px);margin:0 0 14px">Friendly competition, built in.</h3><p>Automated scores, reminders and roundups let your group focus on showing up.</p><p>Track individual progress or rally your team.</p></div>
-</div></section>
-<section class="wrap landing-section"><div class="landing-bottom"><div class="landing-kicker">Ready to try it?</div><h2>Bring the challenge to your server.</h2><p>Invite your group, set your goals, and make the challenge your own. This independent project is still evolving.</p><div class="landing-actions"><a class="landing-button" href="https://discord.com/oauth2/authorize?client_id=1572338408179638483" target="_blank" rel="noopener noreferrer">Add to Discord</a><a class="secondary" href="/journal/workout-challenge-bot/">Read the build story</a></div><nav class="landing-legal" aria-label="App policies and support"><a href="https://github.com/jca-studio/workout-challenge-bot/blob/main/TERMS.md" target="_blank" rel="noopener noreferrer">Terms of Service</a><a href="https://github.com/jca-studio/workout-challenge-bot/blob/main/PRIVACY.md" target="_blank" rel="noopener noreferrer">Privacy Policy</a><a href="mailto:jenna@jca-studio.com?subject=Workout%20Challenge%20Bot%20Support">Get support</a></nav><p class="landing-note" style="margin-top:20px">Not affiliated with or endorsed by Discord. Choose activities that are safe for you; this bot is for motivation, not personalized health advice.</p></div></section>
+<section class="wrap landing-section landing-gallery-section" aria-labelledby="preview-title"><div class="landing-kicker">A peek inside</div><h2 id="preview-title">See the challenge in action.</h2><div class="landing-gallery" aria-label="Illustrations of the Discord challenge experience"><button type="button" class="landing-gallery-control landing-gallery-prev" aria-label="Previous illustration">←</button><div class="landing-gallery-frame"><figure class="landing-gallery-slide"><img src="/how-it-works.png" alt="Illustrated guide to how the Discord fitness challenge works" loading="lazy"><figcaption>How the challenge works</figcaption></figure><figure class="landing-gallery-slide" hidden><img src="/bot-signup-post.png" alt="Illustrative Discord sign-up post" loading="lazy"><figcaption>Sign-ups in Discord</figcaption></figure><figure class="landing-gallery-slide" hidden><img src="/how-points-work.png" alt="Illustrated guide to weekly goals and daily mini mission points" loading="lazy"><figcaption>Goals, missions, and points</figcaption></figure><figure class="landing-gallery-slide" hidden><img src="/bot-morning-roundup.png" alt="Illustrative Discord daily roundup and rankings" loading="lazy"><figcaption>Roundups and standings</figcaption></figure></div><button type="button" class="landing-gallery-control landing-gallery-next" aria-label="Next illustration">→</button></div><div class="landing-gallery-count" aria-live="polite">1 / 4</div><p class="landing-gallery-note">Illustrative graphics from the build story—not actual Discord screenshots.</p></section>
+<section class="wrap landing-section"><div class="landing-bottom"><div class="landing-kicker">Ready to try it?</div><h2>Bring the challenge to your server.</h2><p>Invite your group, set your goals, and make the challenge your own. This independent project is still evolving.</p><div class="landing-actions"><a class="landing-button" href="https://discord.com/oauth2/authorize?client_id=1572338408179638483" target="_blank" rel="noopener noreferrer">Add to Discord</a></div><nav class="landing-legal" aria-label="App policies and support"><a href="https://github.com/jca-studio/workout-challenge-bot/blob/main/TERMS.md" target="_blank" rel="noopener noreferrer">Terms of Service</a><a href="https://github.com/jca-studio/workout-challenge-bot/blob/main/PRIVACY.md" target="_blank" rel="noopener noreferrer">Privacy Policy</a><a href="mailto:jenna@jca-studio.com?subject=Workout%20Challenge%20Bot%20Support">Get support</a></nav><p class="landing-note" style="margin-top:20px">Not affiliated with or endorsed by Discord. Choose activities that are safe for you; this bot is for motivation, not personalized health advice.</p></div></section>
 </main>
 <footer class="wrap footer"><span>© 2026 JCA Studio · An independent space by Jenna Clark</span><span><a href="mailto:jenna@jca-studio.com">Email</a> · <a href="https://www.linkedin.com/in/jennaswyclark/" target="_blank" rel="noopener noreferrer">LinkedIn</a><span class="dot"> ●</span></span></footer>
-</body></html>
+<script>(()=>{const slides=[...document.querySelectorAll('.landing-gallery-slide')];if(!slides.length)return;let index=0;const count=document.querySelector('.landing-gallery-count');const show=n=>{index=(n+slides.length)%slides.length;slides.forEach((s,i)=>s.hidden=i!==index);count.textContent=(index+1)+' / '+slides.length};document.querySelector('.landing-gallery-prev').addEventListener('click',()=>show(index-1));document.querySelector('.landing-gallery-next').addEventListener('click',()=>show(index+1));})();</script></body></html>
