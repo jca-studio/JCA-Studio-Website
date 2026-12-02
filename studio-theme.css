@@ -327,3 +327,17 @@ body,.edition{background:var(--studio-cream)!important;color:var(--ink)!importan
  .about-page .about-intro-layout .about-deck{font-size:16px!important}
  .studio-manifesting-year{font-size:80px}
 }
+
+/* Studio-wide header consistency: same green contact button everywhere. */
+.mast-inner .nav a:last-child{display:inline-flex;align-items:center;justify-content:center;background:#D6F052;border-radius:999px;padding:11px 20px;color:#191A1D!important;font-weight:800!important;line-height:1.15;text-decoration:none!important}
+.mast-inner .nav a:last-child:hover{background:#204B3A;color:#fff!important}
+.mast-inner .nav{align-items:center}
+.mast-inner .nav a:not(:last-child){font-weight:700!important;color:#191A1D!important}
+.mast-inner .nav a:not(:last-child):hover{color:#3654D7!important}
+.studio-wordmark{color:#191A1D!important}
+.studio-build-content h3,.project-index-copy h2{color:#191A1D!important}
+.project-index-copy .eyebrow{color:#8D3468!important}
+.studio-hero-kicker{color:#395744!important}
+.project-list-heading .subtitle{max-width:740px}
+.about-inline-link{color:#3654D7!important;text-decoration:underline!important;text-underline-offset:3px}
+@media(max-width:550px){.mast-inner .nav a:last-child{padding:9px 14px}.mast-inner .nav{gap:12px!important}}
