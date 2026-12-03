@@ -507,3 +507,29 @@ body,.edition{background:var(--studio-cream)!important;color:var(--ink)!importan
 
 /* Keep the Clarkos title artwork visible in the homepage feature thumbnail. */
 .studio-build-grid .studio-build-card:first-child .studio-build-image img{object-position:center top!important}
+
+/* Simplified, challenge-led project narratives. */
+.project-story-page .project-story-main-heading{font:750 clamp(34px,4vw,54px)/1.12 var(--sans)!important;letter-spacing:-.055em!important;color:#191A1D!important;margin:0 0 18px!important}
+.project-story-page .project-story-facts{display:block!important;max-width:850px}
+.project-story-page .project-story-facts article{display:grid;grid-template-columns:170px minmax(0,1fr);gap:clamp(18px,3vw,42px);align-items:start;padding:18px 0!important}
+.project-story-page .project-story-facts h3{margin:0!important;font:750 16px/1.4 var(--sans)!important}
+.project-story-page .project-story-facts p{margin:0!important;font:400 15px/1.62 var(--sans)!important;max-width:680px}
+.project-story-page .project-story-timeline{margin-top:23px}
+.project-story-page .project-story-hero--clarkos .project-story-deck{font-weight:600;color:#2E3B35;font-size:clamp(18px,1.75vw,23px)}
+.project-story-journal-entry{display:grid;grid-template-columns:120px minmax(0,1fr) 22px;gap:clamp(16px,3vw,30px);align-items:start;border-top:1px solid var(--rule);padding:23px 0!important}
+.project-story-journal-entry .project-entry-art{width:120px;height:116px;display:block;overflow:hidden;background:#E9F1D4;border-radius:9px}
+.project-story-journal-entry .project-entry-art img{width:100%;height:100%;display:block;object-fit:cover}
+.project-story-journal-entry .project-detail-number{font:700 11px/1.4 var(--sans);color:#8D3468;letter-spacing:0;text-transform:none;margin:0 0 8px}
+.project-story-journal-entry h3{font:750 clamp(18px,2vw,25px)/1.25 var(--sans);letter-spacing:-.03em;margin:0 0 8px}
+.project-story-journal-entry h3 a{color:#191A1D;text-decoration:none}.project-story-journal-entry h3 a:hover{color:#3654D7}
+.project-story-journal-entry p{font:400 13px/1.6 var(--sans);color:var(--soft);margin:0}
+.project-story-journal-entry .project-detail-arrow{align-self:center;color:#3654D7;text-decoration:none}
+/* Browser-native read aloud controls on every build-journal article. */
+.article-listen{display:flex;align-items:center;gap:9px;flex-wrap:wrap;margin:18px 0 10px;font-family:var(--sans)}
+.article-listen button{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:39px;border:1px solid #CCC8C4;border-radius:999px;background:#FFFDFB;padding:9px 14px;font:650 12px/1.35 var(--sans);color:#191A1D;cursor:pointer}
+.article-listen button:hover:not(:disabled){border-color:#204B3A;color:#204B3A}
+.article-listen button:focus-visible{outline:2px solid #3654D7;outline-offset:2px}
+.article-listen button:disabled{opacity:.45;cursor:not-allowed}
+.article-listen button.listen-primary{background:#204B3A;border-color:#204B3A;color:white}
+.article-listen .article-listen-status{font:400 12px/1.4 var(--sans);color:var(--soft)}
+@media(max-width:670px){.project-story-page .project-story-facts article{grid-template-columns:1fr;gap:6px;padding:14px 0!important}.project-story-journal-entry{grid-template-columns:85px minmax(0,1fr) 15px;gap:11px}.project-story-journal-entry .project-entry-art{width:85px;height:86px}.project-story-journal-entry h3{font-size:17px}.article-listen button{padding:8px 12px}}
