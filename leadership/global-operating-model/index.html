@@ -98,49 +98,105 @@
 .case-links a:last-child{color:#204B3A!important;background:transparent;border:1px solid #204B3A}
 @media(max-width:850px){.case-summary{grid-template-columns:1fr}.case-roadmap{grid-template-columns:repeat(2,1fr)}.case-dash-body{grid-template-columns:1fr}.case-model{grid-template-columns:1fr}.case-model-arrow{transform:rotate(90deg);padding:2px}}
 @media(max-width:620px){.case-hero{padding:35px 0 25px}.case-section{padding:24px 0 30px}.case-figure{padding:13px}.case-text-grid,.case-impact{grid-template-columns:1fr;gap:14px}.case-roadmap{grid-template-columns:1fr}.case-dash-metrics{grid-template-columns:1fr 1fr}.case-dash-metrics>div:last-child{grid-column:1/-1}.case-dashboard{padding:11px}.case-dash-body{gap:9px}.case-chart,.case-scenario{padding:14px}.case-bar-row{grid-template-columns:70px 1fr 32px;gap:6px;font-size:10px}}
+
+/* Editorial leadership story: article rhythm instead of stacked case-study modules. */
+.case-story{padding-bottom:60px}
+.case-story-hero{max-width:1060px;padding:clamp(34px,5vw,67px) 0 28px}
+.case-story-hero .case-eyebrow{font-size:12px;letter-spacing:0;text-transform:none;margin-bottom:12px}
+.case-story-hero h1{font-size:clamp(37px,5vw,66px);max-width:950px;line-height:1.09;margin:0 0 16px}
+.case-story-hero .case-deck{font-size:clamp(19px,2.1vw,25px);line-height:1.45;max-width:850px;margin:0 0 15px}
+.case-story-context{font-size:12px;color:#6B746B;line-height:1.6;margin:0;max-width:820px}
+.case-story-article{max-width:940px;margin:0 auto}
+.case-story-section{padding:clamp(24px,3.8vw,41px) 0;border-top:1px solid #DFE3DA}
+.case-story-section h2{font:750 clamp(26px,3.3vw,39px)/1.17 var(--sans);letter-spacing:-.05em;margin:0 0 20px;color:#203629}
+.case-story-section>p{font:400 clamp(16px,1.42vw,18px)/1.79 var(--sans);color:#3E4B41;max-width:800px;margin:0 0 18px}
+.case-story-section>p strong{font-weight:750;color:#234032}
+.case-story-section>p em{font-style:italic;color:#254733}
+.case-story-figure{margin:26px 0 0;border:0;background:#F3F5F0;border-radius:13px;padding:clamp(14px,2.5vw,28px)}
+.case-story-figure figcaption{font:400 12px/1.6 var(--sans);color:#687366;margin:13px 3px 0}
+.case-story-model{display:grid;grid-template-columns:1fr 40px 1fr;gap:12px;align-items:stretch}
+.case-story-fragmented,.case-story-coordinated{background:#FFFEFA;border:1px solid #DDE1D9;padding:20px;border-radius:11px;min-width:0}
+.case-story-fragmented h3,.case-story-coordinated h3{font:750 19px/1.25 var(--sans);letter-spacing:-.04em;margin:0 0 5px}
+.case-story-fragmented>p,.case-story-coordinated>p{font:400 12px/1.5 var(--sans);color:#687268;margin:0 0 19px}
+.case-story-tracker-cloud{display:flex;align-items:center;justify-content:center;align-content:center;gap:8px;flex-wrap:wrap;min-height:165px;max-width:360px;margin:auto;transform:rotate(-2deg)}
+.case-story-tracker-cloud span{border:1px solid #D3D6CF;background:#F2ECE4;padding:10px 12px;border-radius:5px;font:650 11px/1.2 var(--sans);color:#6D594C;box-shadow:3px 3px 0 #EEE9E1}
+.case-story-tracker-cloud span:nth-child(2n){transform:rotate(5deg);background:#ECEBE5}
+.case-story-tracker-cloud span:nth-child(3n){transform:rotate(-5deg);background:#F1E7DF}
+.case-story-scattered-lines{text-align:center;color:#8B7367;letter-spacing:18px;font-size:17px;margin-top:7px}
+.case-story-transform{display:grid;place-items:center;font-size:28px;color:#56825D}
+.case-story-system{background:#E7F0E4;border:1px solid #D0DECA;border-radius:9px;display:flex;flex-direction:column;align-items:stretch;text-align:center;gap:7px;padding:13px}
+.case-story-system div,.case-story-system strong{font:750 12px/1.4 var(--sans);padding:12px 10px;background:#FFFEFB;border-radius:6px;color:#22402E}
+.case-story-system strong{background:#25503B;color:#FFF}
+.case-story-system b{font:750 16px/1 var(--sans);color:#739276}
+.case-story-steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.case-story-steps>div{border-top:2px solid #55785C;padding:13px 4px 2px}
+.case-story-steps span{display:block;color:#617A60;font:750 12px/1.5 var(--sans);margin:0 0 14px}
+.case-story-steps strong{font:750 17px/1.3 var(--sans);color:#214632}
+.case-story-steps p{font:400 13px/1.58 var(--sans);color:#5B665D;margin:8px 0}
+.case-story-prototype{border:1px solid #D8E1D3;border-radius:11px;overflow:hidden;margin:26px 0 0}
+.case-story-prototype>summary{cursor:pointer;list-style:none;padding:18px 22px;background:#EDF3E8;color:#234530;font:750 15px/1.4 var(--sans);display:flex;justify-content:space-between;gap:20px}
+.case-story-prototype>summary::-webkit-details-marker{display:none}
+.case-story-prototype[open]>summary span{transform:rotate(45deg)}
+.case-story-prototype .case-dashboard{margin:0;border:0;border-radius:0}
+.case-story-prototype .case-small-note{margin:0;padding:0 20px 20px;background:#E9EFE8}
+.case-story-footer{border-top:1px solid #DCE4DA;padding:23px 0}
+.case-story-footer p{font:400 12px/1.66 var(--sans);max-width:770px;color:#6A756A;margin:0 0 22px}
+.case-story-footer>a{font:750 13px/1.5 var(--sans);color:#25503C;text-decoration:underline;text-underline-offset:4px}
+@media(max-width:760px){.case-story-model{grid-template-columns:1fr}.case-story-transform{transform:rotate(90deg)}.case-story-steps{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:520px){.case-story-hero h1{font-size:clamp(36px,8vw,45px)}.case-story-hero .case-deck{font-size:19px}.case-story-section>p{font-size:16px;line-height:1.74}.case-story-steps{grid-template-columns:1fr 1fr;gap:12px}.case-story-figure{padding:14px}}
 </style>
 </head><body><header class="mast"><div class="wrap mast-inner"><a href="/" class="logo" aria-label="JC/A Studio home"><span class="studio-wordmark">JC<span class="studio-slash">/</span>A <span class="studio-name">Studio</span></span></a><nav class="nav" aria-label="Main navigation"><a href="/journal/">Projects</a><a href="/about/">About</a><a href="/about/#contact">Contact</a></nav></div></header>
-<main class="case-study">
-<section class="wrap case-hero">
-<p class="case-eyebrow">Leadership case study · Strategy &amp; Operations · Business transformation</p>
+<main class="case-study case-story">
+<article>
+<header class="wrap case-hero case-story-hero">
+<p class="case-eyebrow">Leadership story · Strategy &amp; Operations</p>
 <h1>Building a More Adaptive Global Operating Model<span class="dot">.</span></h1>
 <p class="case-deck">How I helped turn fragmented financial operations into better visibility, stronger accountability, and more intentional resource decisions.</p>
-<p class="case-disclosure"><strong>About this case study:</strong> This retrospective draws on work I led in a previous in-house leadership role, before JC/A Studio. Organizational details are generalized. All financial figures and dashboard screens below are fictional illustrations, not actual company data or a deployed application.</p>
+<p class="case-story-context">A retrospective from a previous in-house leadership role. Organization details have been generalized to protect confidentiality.</p>
+</header>
+<div class="wrap case-story-article">
+<section class="case-story-section" aria-labelledby="case-challenge">
+<h2 id="case-challenge">The data existed. The clarity didn't.</h2>
+<p>This is a problem many global organizations know all too well. Someone starts a spreadsheet to track a budget. Another team creates its own version. A country builds a local tracker, a region creates a rollup, and before long dozens of spreadsheets are supposed to tell one coherent story—whether or not they're actually connected.</p>
+<p>That's the situation I walked into. A global organization was adapting to changing priorities, but its financial processes hadn't kept pace. Regional and country trackers used different formulas, inconsistent spending categories, and different approaches to forecasting when expenses would occur. Some local forecasts weren't included in the master view even when actual spending was. People spent enormous effort maintaining and reconciling trackers, yet leaders still struggled to see where resources were going.</p>
+<p>The friction went beyond the numbers. FP&amp;A needed more dependable forecasts and fewer surprises. Business leaders wanted Finance to understand the value of their work. Without a common view, budget conversations could become defensive and requests for more funding felt like the default response. What looked like a spreadsheet problem was really an operating-model problem: fragmented ownership, inconsistent information, and eroding trust.</p>
+<figure class="case-story-figure" aria-labelledby="case-model-heading">
+<div class="case-story-model">
+<div class="case-story-fragmented"><h3 id="case-model-heading">What I walked into</h3><p>Dozens of local trackers. Different definitions. Manual reconciliation.</p><div class="case-story-tracker-cloud"><span>Team A</span><span>Country B</span><span>Region C</span><span>Expenses</span><span>Budget</span><span>Forecast</span><span>Rollup?</span><span>Actuals</span></div><div class="case-story-scattered-lines" aria-hidden="true">↗ &nbsp; ↙ &nbsp; ↔ &nbsp; ↗</div></div>
+<div class="case-story-transform" aria-hidden="true"><span>→</span></div>
+<div class="case-story-coordinated"><h3>What we built toward</h3><p>Consistent inputs. Clear ownership. Shared visibility.</p><div class="case-story-system"><div>Local teams and familiar tools</div><b>↓</b><div>Shared categories and AI-assisted analysis</div><b>↓</b><strong>Decision-ready financial view</strong></div></div></div>
+<figcaption>A conceptual illustration of the operating-model change—not a reproduction of a company's internal systems.</figcaption>
+</figure>
 </section>
-<section class="wrap case-summary" aria-label="Transformation at a glance">
-<div><strong>Global coordination</strong><span>Redesigned how distributed teams and Finance shared information and responsibilities.</span></div>
-<div><strong>Less manual work</strong><span>Simplified recurring touchpoints and introduced standardized, AI-assisted reporting.</span></div>
-<div><strong>Better decisions</strong><span>Established a regular cadence for reviewing spend, forecasts and evolving priorities.</span></div>
+<section class="case-story-section" aria-labelledby="case-approach">
+<h2 id="case-approach">How I approached it</h2>
+<p>I started by listening. Over my first weeks, I spoke with the people doing the work and the leaders depending on it. I wanted to understand how information moved, where it broke down, and what each person needed from a better process. One question I kept asking was: <em>“If you could wave a magic wand and fix one thing, what would it be?”</em></p>
+<p>The conversations made it clear that I couldn't solve this by introducing a shiny new system and asking everyone to change overnight. The people maintaining these trackers had actual day jobs. Any solution that added more administrative work would struggle to stick. So I focused on the smallest behavior change that could make the whole process better.</p>
+<p>We simplified recurring finance coordination, clarified ownership, and brought in an operations lead to help manage the work. Regional teams could continue using familiar spreadsheets—but with a shared tagging structure for expenses and more consistent forecasting practices. In effect, my ask was: <strong>“If you can categorize spending consistently, we'll take care of the rest.”</strong></p>
+<p>That foundation mattered. With information structured more consistently, I could use AI-assisted analysis and reporting to help consolidate the existing data and make recurring financial reviews more useful. AI didn't make spending decisions for the organization. It helped us spend less energy reconstructing information and more energy discussing what the information meant.</p>
+<figure class="case-story-figure case-story-process"><div class="case-story-steps" aria-label="Retrospective transformation approach">
+<div><span>01</span><strong>Listen</strong><p>Find the real friction, not just the reported symptoms.</p></div>
+<div><span>02</span><strong>Simplify</strong><p>Reduce coordination and make ownership clearer.</p></div>
+<div><span>03</span><strong>Standardize</strong><p>Ask for one manageable change in how spending is categorized.</p></div>
+<div><span>04</span><strong>Enable decisions</strong><p>Use practical AI and a regular review cadence to act on better information.</p></div>
+</div><figcaption>A retrospective summary of the approach rather than a historical project-plan artifact.</figcaption></figure>
 </section>
-<section class="wrap case-section" aria-labelledby="case-challenge"><p class="case-section-label">01 / The challenge</p><h2 id="case-challenge">The data existed. The clarity didn't.</h2>
-<p class="case-intro">A global organization was adapting to new priorities, but its financial processes hadn't kept pace. Dozens of regional and country spreadsheets used inconsistent formulas, forecast timing, and spending categories. Leaders struggled to understand where budgets were going; FP&amp;A needed more dependable forecasts.</p>
-<p class="case-intro">Quarterly requests for more funding had become routine—even when the more useful answer was better visibility into resources the organization already had. The problem was bigger than spreadsheets: it involved ownership, trust, financial discipline, and how decisions were made.</p>
-<figure class="case-figure" aria-labelledby="model-title"><div class="case-model">
-<div class="case-model-side"><h3 id="model-title">Before: fragmented ownership</h3><p>Familiar tools, but inconsistent definitions, connections and manual rollups.</p><div class="case-sheet-collection"><div class="case-sheet">Country tracker</div><div class="case-sheet">Region tracker</div><div class="case-sheet">Team tracker</div><div class="case-sheet">Master sheet</div><div class="case-sheet">Local forecast</div><div class="case-sheet">Expense log</div></div><p class="case-flow-note">Inconsistent categories → reconciliation → reactive budget conversations</p></div>
-<div class="case-model-arrow" aria-hidden="true">➜</div>
-<div class="case-model-side case-model-side--after"><h3>After: coordinated intelligence</h3><p>Keep manageable local processes while improving consistency and accountability.</p><div class="case-layer"><strong>Shared categories &amp; ownership</strong><span>Clearer definitions, fewer recurring contacts</span></div><div class="case-layer-line" aria-hidden="true">↓</div><div class="case-layer case-layer--dark"><strong>AI-assisted consolidation &amp; reporting</strong><span>Systematic analysis of standardized information</span></div><div class="case-layer-line" aria-hidden="true">↓</div><div class="case-layer"><strong>Executive decision rhythm</strong><span>Monthly reviews · QBRs · resource discussions</span></div></div></div><figcaption>Conceptual before-and-after operating model. This diagram illustrates transferable principles, not an employer's internal architecture.</figcaption></figure>
+<section class="case-story-section" aria-labelledby="case-impact">
+<h2 id="case-impact">What changed</h2>
+<p>Once reporting became more reliable, the conversations changed too. Monthly check-ins and quarterly business reviews gave leaders a clearer picture of spending pace, forecast-versus-actual performance, working versus non-working expenses, and where budgets might need attention.</p>
+<p>Instead of routinely treating new funding requests as the answer, leaders could examine what was already allocated, adjust forecasts, and explore shifting resources to emerging priorities. Finance and business leadership had a more productive basis for discussing tradeoffs. Forecast-to-actual variance improved, and the recurring financial process became much less dependent on a large group of people manually coordinating spreadsheets.</p>
+<p><strong>The meaningful shift wasn't from spreadsheets to software. It was from reacting to budget problems to actively managing resources.</strong></p>
 </section>
-<section class="wrap case-section" aria-labelledby="case-diagnosis"><p class="case-section-label">02 / The diagnosis</p><h2 id="case-diagnosis">Listen before prescribing.</h2>
-<div class="case-text-grid"><div><h3>Start with people</h3><p>I began with a listening tour: who was responsible for what, where work broke down, and what each leader most wanted to fix. I asked a simple question: “If you could wave a magic wand and change one thing, what would it be?”</p></div><div><h3>Look beneath the symptoms</h3><p>Leadership felt misunderstood by Finance. FP&amp;A wanted accurate forecasts and early warning when spending plans changed. Both had legitimate needs. Inconsistent data and unclear responsibilities were amplifying that disconnect.</p></div></div></section>
-<section class="wrap case-section" aria-labelledby="case-approach"><p class="case-section-label">03 / The transformation</p><h2 id="case-approach">Make the next change achievable.</h2>
-<p class="case-intro">Instead of insisting on an immediate technology replacement, I prioritized changes people could adopt. The approach was to improve the existing system while building the foundation for something better.</p>
-<figure class="case-figure"><div class="case-roadmap">
-<div class="case-stage"><b>01 / Discover</b><h3>Understand</h3><p>Interview stakeholders, map workflows and distinguish symptoms from root causes.</p></div>
-<div class="case-stage"><b>02 / Stabilize</b><h3>Simplify</h3><p>Clarify responsibilities, streamline Finance touchpoints and create a smaller network of contacts.</p></div>
-<div class="case-stage"><b>03 / Standardize</b><h3>Align</h3><p>Introduce consistent spend categories and forecasting practices without replacing every familiar tool.</p></div>
-<div class="case-stage"><b>04 / Operationalize</b><h3>Decide</h3><p>Use AI-assisted analysis, automated reporting and regular executive reviews to guide resource decisions.</p></div></div><div class="case-next"><strong>Forward-looking extension · Solve for today. Build for tomorrow.</strong><p>I also began exploring an AI-assisted prototype for more intuitive financial tracking. It was not completed or deployed. The modern concept below demonstrates how I would extend that thinking today.</p></div><figcaption>Retrospective framing of the approach, not a claim that this exact four-stage diagram was formally issued at the time.</figcaption></figure>
-<p class="case-quote">“Adopt a shared tagging structure, and we'll take care of the complexity behind the scenes.”</p>
-<p class="case-intro">That was the practical adoption choice: ask teams for the smallest meaningful behavior change, then use clearer ownership, a dedicated operations lead, and AI-assisted reporting to do the heavier work centrally.</p>
+<section class="case-story-section" aria-labelledby="case-lessons">
+<h2 id="case-lessons">What I'd carry forward</h2>
+<p>This work reinforced something I believe about transformation: <strong>build with people, not just for people.</strong> Listen before prescribing. Separate transparency from administrative responsibility. And design systems around the decisions leaders need to make—not merely the dashboards they might look at.</p>
+<p>It also taught me something I'd do differently. I would communicate the shared diagnosis, implementation roadmap, and decision-making responsibilities earlier and more consistently. Listening helps you understand a team; bringing people through change also means showing how their input shapes the decisions and what will happen next.</p>
 </section>
-<section class="wrap case-section" aria-labelledby="case-impact"><p class="case-section-label">04 / The business impact</p><h2 id="case-impact">From requesting more budget to managing it better.</h2>
-<p class="case-intro">Monthly financial check-ins and quarterly business reviews gave leaders a clearer view of budget pacing, spending categories, forecast-versus-actual performance and risks across teams. That supported forecast adjustments and conversations about rebalancing resources to emerging priorities.</p>
-<div class="case-impact"><div><h3>More reliable forecasting</h3><p>Improved tracking and reporting reduced forecast-to-actual variance without making every regional leader a spreadsheet expert.</p></div><div><h3>Less coordination overhead</h3><p>Recurring financial tracking moved from a large, dispersed group to a smaller network of designated contacts, with operational support and automated reporting.</p></div><div><h3>Better FP&amp;A collaboration</h3><p>Budget conversations became more grounded in shared information and demonstrated financial discipline, making routine requests for additional funding less necessary.</p></div><div><h3>More adaptive allocation</h3><p>Leaders had a better basis for forecasting, identifying spending headroom and considering how to shift resources as priorities evolved.</p></div></div>
-</section>
-<section class="wrap case-section" aria-labelledby="case-lessons"><p class="case-section-label">05 / Leadership lessons</p><h2 id="case-lessons">Build with people, not just for people.</h2>
-<div class="case-text-grid"><div class="case-prose"><p><strong>Listen before prescribing.</strong> People know where the work hurts; understanding their perspective helps distinguish friction from root causes.</p><p><strong>Separate transparency from administration.</strong> Leaders need visibility, but they don't all need to maintain the system producing it.</p><p><strong>Design around decisions, not dashboards.</strong> The value of reporting is the action it enables.</p></div><div class="case-reflection"><h3>What I'd do differently</h3><p>I'd communicate the shared diagnosis, roadmap and decision rights earlier and more deliberately. Listening creates understanding; sustained change also requires clarity about how input informs decisions and how teams will be brought along through implementation.</p></div></div>
-</section>
-<section class="wrap case-section" aria-labelledby="case-concept"><p class="case-section-label">06 / Reimagining the system today</p><h2 id="case-concept">What could a decision-first experience look like?</h2>
-<p class="case-intro">An illustrative executive dashboard using entirely fictional budgets and forecasts. Instead of another expense tracker, the emphasis is on the decision: which regions may have capacity, where is additional funding needed, and what tradeoffs should leaders evaluate?</p>
+<section class="case-story-section" aria-labelledby="case-today">
+<h2 id="case-today">If I were building it today</h2>
+<p>I'd still start with people, workflows, and the decisions that matter. I'd still avoid forcing a wholesale tool migration just to make the system look modern. But I'd explore a more intuitive financial experience that brings regional forecasts, spending classifications, and potential resource tradeoffs into one place.</p>
+<p>I began exploring an AI-assisted financial application concept alongside the original transformation, but it wasn't completed or deployed. The example below is a separate, independently created illustration of what a more decision-focused interface could look like today.</p>
+<details class="case-story-prototype"><summary>Explore a fictional resource-allocation example <span aria-hidden="true">+</span></summary>
 <div class="case-dashboard" aria-label="Interactive fictional executive budget dashboard">
 <div class="case-dash-top"><h3>Global resource allocation</h3><span>ILLUSTRATIVE · FICTIONAL DATA · USD MILLIONS</span></div>
 <div class="case-dash-metrics"><div><small>Annual budget</small><strong>$40M</strong></div><div><small>Full-year forecast</small><strong>$37M</strong></div><div><small>Forecast headroom</small><strong>$3M</strong></div></div>
@@ -156,10 +212,11 @@
 <dl><div><dt>EMEA remaining headroom</dt><dd id="emea-headroom">$2.0M</dd></div><div><dt>APAC forecast gap</dt><dd id="apac-gap">$1.0M</dd></div></dl>
 <p class="case-dash-insight" id="case-insight" aria-live="polite">APAC remains $1.0M above its current allocation. Explore how much EMEA could transfer without exceeding its forecast.</p></div></div></div>
 <p class="case-small-note">All financial data, regional examples and interface elements in this interactive concept are fictional. The dashboard is a design demonstration, not actual financial results or a system deployed during the original work. A real reallocation would require FP&amp;A review, forecast validation, commitments and strategic approval.</p>
+</details>
 </section>
-<section class="wrap case-section" aria-labelledby="case-close"><p class="case-section-label">The bigger idea</p><h2 id="case-close">Better operations create room for better decisions.</h2><p class="case-intro">The goal was never simply to modernize spreadsheets. It was to create a more trustworthy, adaptable way for people to manage resources together—and use technology only where it made the work better.</p>
-<div class="case-links"><a href="/journal/">Explore other projects →</a><a href="/about/">About JC/A Studio →</a></div>
-</section>
+<div class="case-story-footer"><p><strong>A note on confidentiality:</strong> This article describes work I led in a previous in-house role, not a JC/A Studio client engagement. The organization is intentionally unnamed. Any diagram, financial figure, or interactive interface on this page is illustrative; the dashboard uses entirely fictional data and was not a deployed system.</p><a href="/journal/">More work from JC/A Studio →</a></div>
+</div>
+</article>
 </main><footer class="studio-site-footer" id="contact" aria-label="Site footer"><div class="studio-footer-wrap"><div class="studio-footer-content"><div class="studio-footer-intro"><h2>Want to connect?</h2><p>Have something interesting in mind? Ideas, collaborations, or just conversation—I'd love to connect.</p><a href="mailto:jenna@jca-studio.com">Say hello →</a></div><div class="studio-footer-col"><h3>Explore</h3><a href="/">Home</a><a href="/journal/">Projects</a><a href="/ai-receipts/">AI Receipts</a><a href="/about/">About</a></div><div class="studio-footer-col"><h3>Connect</h3><a href="/about/#contact">Contact</a><a href="https://www.linkedin.com/in/jennaswyclark/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a><a href="mailto:jenna@jca-studio.com">Email ↗</a></div></div><div class="studio-footer-foot">© 2026 JC/A Studio · An independent space by Jenna Clark</div></div></footer>
 <script>(function(){const slider=document.getElementById('case-transfer');if(!slider)return;const ids={amount:document.getElementById('transfer-amount'),emea:document.getElementById('emea-headroom'),apac:document.getElementById('apac-gap'),emeaBar:document.getElementById('emea-budget-bar'),apacBar:document.getElementById('apac-budget-bar'),emeaLabel:document.getElementById('emea-budget-label'),apacLabel:document.getElementById('apac-budget-label'),insight:document.getElementById('case-insight')};const money=n=>'$'+n.toFixed(2).replace(/\.00$/,'\.0')+'M';function update(){const t=Number(slider.value);const e=11-t,a=9+t;ids.amount.textContent=money(t);ids.emea.textContent=money(e-9);ids.apac.textContent=money(Math.max(0,10-a));ids.emeaBar.style.width=(e/15*100)+'%';ids.apacBar.style.width=(a/15*100)+'%';ids.emeaLabel.textContent=money(e);ids.apacLabel.textContent=money(a);ids.insight.textContent=t===0?'APAC remains $1.0M above its current allocation. Explore how much EMEA could transfer without exceeding its forecast.':t<1?'A '+money(t)+' transfer reduces APAC’s forecast gap to '+money(1-t)+' while leaving EMEA '+money(e-9)+' of headroom.':'A '+money(t)+' transfer covers APAC’s forecast gap'+(t>1?' and creates '+money(t-1)+' of headroom':'')+'. Confirm regional commitments and priorities before any real decision.';}slider.addEventListener('input',update);update();})();</script>
 </body></html>
