@@ -504,3 +504,6 @@ body,.edition{background:var(--studio-cream)!important;color:var(--ink)!importan
 .project-story-clarkos .project-detail-heading h2{font:750 clamp(27px,2.8vw,38px)/1.17 var(--sans)!important;letter-spacing:-.04em!important;text-transform:none!important}
 @media(max-width:820px){.project-story-page .project-story-hero--clarkos{grid-template-columns:1fr!important;gap:22px}.project-story-page .project-story-hero--clarkos img{max-height:400px;object-fit:contain}.project-story-glance-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:620px){.project-story-page .project-story-hero{padding-top:22px;padding-bottom:29px}.project-story-section-head{display:block}.project-story-section-head h2{margin-top:9px!important}.project-story-facts{grid-template-columns:1fr}.project-story-page .project-story-hero h1{font-size:clamp(31px,7vw,43px)!important}.project-story-page .project-story-hero .lead,.project-story-page .project-story-deck{font-size:16px}.project-story-glance-grid{grid-template-columns:1fr 1fr;gap:9px}.project-story-glance-grid article{padding:13px}.project-story-glance-grid h3{font-size:14px}.project-story-glance-grid p{font-size:12px}}
+
+/* Keep the Clarkos title artwork visible in the homepage feature thumbnail. */
+.studio-build-grid .studio-build-card:first-child .studio-build-image img{object-position:center top!important}
