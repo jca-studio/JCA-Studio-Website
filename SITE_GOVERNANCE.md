@@ -53,3 +53,7 @@ Not authorized:
 - A structured content index to generate project and latest-entry listings rather than editing multiple HTML pages by hand.
 
 An editorial lock in this Markdown file is **a working rule, not a technical GitHub lock**. Technical enforcement requires configuring and testing the CI and repository rules.
+
+## Brand assets — locked approval requirement
+
+**Brand asset approval rule (effective December 9, 2026):** JC/A Studio's approved identity is the original black-square logo with the white “JC/A” wordmark and small “STUDIO” beneath it, as shown in the owner's LinkedIn company-logo screenshot. All existing approved logos, wordmarks, favicons, social thumbnails, and brand colors are locked. Do not redraw, recreate, approximate, replace, restyle, recolor, crop, or otherwise change any brand asset or social-sharing artwork without the owner's explicit, asset-specific approval *before* committing, merging, or deploying it. Use original approved source files whenever available; if an original is unavailable, disclose that limitation and present the exact proposed asset and affected pages for approval. Approval of unrelated copy, page design, or deployment does not constitute approval of a brand change. Verify the rendered preview and social metadata after an authorized update.
