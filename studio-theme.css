@@ -637,3 +637,138 @@ body,.edition{background:var(--studio-cream)!important;color:var(--ink)!importan
 .about-credentials .about-booking-link{margin-top:14px}
 .about-credentials .about-booking-link a{color:#24533A!important;font:750 14px/1.5 var(--sans);text-decoration:underline!important;text-underline-offset:4px}
 @media(max-width:440px){.studio-footer-actions{align-items:flex-start;flex-direction:column;gap:13px}}
+
+
+/* ================================================================
+   EDITORIAL PALETTE · APPROVED DEC 2026
+   Warm white, ink, chartreuse and restrained muted magenta.
+   Palette only: preserve approved logo, favicon, illustrations,
+   imagery, layout and content. Scope special project artwork.
+   ================================================================ */
+:root,body,.edition{
+  --paper:#F8F7F4;--ink:#171719;--soft:#625F62;--rule:#E4E1DD;
+  --blue:#9E386B;--burgundy:#9E386B;
+  --studio-forest:#171719;--studio-citron:#D5F34B;
+  --studio-aubergine:#9E386B;--studio-blush:#F6E8EF;
+  --studio-ice:#F2F0ED;--studio-cream:#F8F7F4;
+  --editorial-ink:#171719;--editorial-paper:#F8F7F4;
+  --editorial-lime:#D5F34B;--editorial-magenta:#9E386B;
+  --editorial-rule:#E4E1DD
+}
+html,body,.edition,.mast{background-color:#F8F7F4!important;color:#171719!important}
+body a:focus-visible,body button:focus-visible{outline-color:#9E386B!important}
+.mast,.mast-inner,.edition .ed-mast{background:#F8F7F4!important}
+.nav a,.edition .ed-nav a{color:#171719!important}
+.nav a:hover,.edition .ed-nav a:hover,.nav a[aria-current]{color:#9E386B!important}
+/* Keep the existing wordmark artwork and its exact approved styling intact. */
+
+/* HOME · type and composition, not a software landing page */
+.edition .studio-home-hero .ed-intro h1{color:#171719!important}
+.edition .studio-home-hero .ed-intro .studio-home-subline{color:#625F62!important}
+.edition .studio-work-gallery-heading{border-color:#E4E1DD!important}
+.edition .studio-work-gallery-heading h2{color:#171719!important}
+.edition .studio-work-gallery-heading>a,
+.edition .studio-work-feature-copy>a,
+.edition .studio-work-recent-grid .studio-build-link{color:#9E386B!important}
+.edition .studio-work-feature{background:#FFF!important;border-color:#E4E1DD!important}
+.edition .studio-work-feature-copy h3{color:#171719!important}
+.edition .studio-work-feature-copy>p:not(.studio-work-kicker){color:#625F62!important}
+.edition .studio-work-kicker,.edition .studio-work-kicker span{color:#9E386B!important}
+.edition .studio-work-feature-diagram{background:#F2F0ED!important;color:#171719!important}
+.edition .studio-feature-diagram-caption{color:#6B6569!important}
+.edition .studio-feature-diagram-before>span{background:#FFF!important;border-color:#D8D4D1!important;color:#444147!important;box-shadow:2px 2px 0 #E7E2DE!important}
+.edition .studio-feature-diagram-arrow{color:#9E386B!important}
+.edition .studio-feature-diagram-after{background:#171719!important;color:#FFF!important}
+.edition .studio-feature-diagram-after strong,.edition .studio-feature-diagram-after span{color:#FFF!important}
+.edition .studio-work-gallery-subhead h3,.edition .studio-work-recent-grid .studio-build-content h3{color:#171719!important}
+.edition .studio-work-recent-grid .studio-build-card{background:#FFF!important;border-color:#E4E1DD!important}
+.edition .studio-work-recent-grid .studio-build-tag{background:#F2F0ED!important;color:#171719!important}
+.edition .studio-work-recent-grid .studio-build-content p{color:#625F62!important}
+.edition .studio-work-next{border-color:#E4E1DD!important}
+.edition .studio-work-next-copy h3{color:#171719!important}
+.edition .studio-work-next-copy>p:not(.studio-work-kicker),
+.edition .studio-work-next-state{color:#625F62!important}
+/* Preserve playful individual project thumbnails, including the 2027 image. */
+
+/* EDITORIAL INDEX · monochrome archive with small plum annotations */
+.projects-editorial .archive-title,
+.projects-editorial .archive-item-title{color:#171719!important}
+.projects-editorial .archive-eyebrow,
+.projects-editorial .archive-tags,
+.projects-editorial .archive-item-link{color:#9E386B!important}
+.projects-editorial .archive-deck,
+.projects-editorial .archive-item-summary,
+.projects-editorial .archive-item-note,
+.projects-editorial .archive-rail{color:#625F62!important}
+.projects-editorial .archive-rail,
+.projects-editorial .archive-item{border-color:#E4E1DD!important}
+.projects-editorial .archive-concept{background:#F2F0ED!important}
+.projects-editorial .archive-mini-trackers span{background:#FFF!important;color:#4A464B!important}
+.projects-editorial .archive-concept .archive-mini-arrow{color:#9E386B!important}
+.projects-editorial .archive-concept .archive-mini-result{background:#171719!important;color:#FFF!important}
+.projects-editorial .archive-item--future .archive-item-title{color:#171719!important}
+
+/* ABOUT · neutral profile, unobtrusive color accents */
+.about-page .about-kicker,.about-page .about-personal-line{color:#9E386B!important}
+.about-page .about-intro-text .about-credentials{border-color:#E4E1DD!important}
+.about-page .about-intro-text .about-credentials strong{color:#171719!important}
+.about-page .about-intro-text .about-credentials .about-meta{color:#625F62!important}
+.about-page .about-booking-link a,.about-inline-link{color:#9E386B!important}
+.about-page .about-approach-grid>div,.about-page .about-lower-grid .about-approach-grid>div{border-color:#E4E1DD!important}
+.about-page .about-lower-grid h2,.about-page .about-lower-grid h3{color:#171719!important}
+/* Portrait stays black-and-white, no changes to existing photo. */
+
+/* LEADERSHIP ARTICLE · turn finance/dashboard green into graphic monochrome */
+.case-story .case-hero h1,.case-story .case-story-section h2,
+.case-story .case-story-section h3{color:#171719!important}
+.case-story .case-hero .case-eyebrow,
+.case-story .case-story-steps span{color:#9E386B!important}
+.case-story .case-story-section>p,.case-story .case-story-section>p strong,
+.case-story .case-story-section>p em{color:#343239!important}
+.case-story .case-story-section{border-color:#E4E1DD!important}
+.case-story .case-story-figure{background:#F3F1EE!important;border-color:#E4E1DD!important}
+.case-story .case-story-fragmented,.case-story .case-story-coordinated{background:#FFF!important;border-color:#DEDAD6!important}
+.case-story .case-story-fragmented h3,.case-story .case-story-coordinated h3{color:#171719!important}
+.case-story .case-story-tracker-cloud span{background:#F2F0ED!important;border-color:#D8D4D1!important;color:#514E51!important;box-shadow:3px 3px 0 #E6E1DD!important}
+.case-story .case-story-transform,.case-story .case-story-system b{color:#9E386B!important}
+.case-story .case-story-system{background:#EEECEA!important;border-color:#D8D4D1!important}
+.case-story .case-story-system div{background:#FFF!important;color:#171719!important}
+.case-story .case-story-system strong{background:#171719!important;color:#FFF!important}
+.case-story .case-story-steps>div{border-color:#171719!important}
+.case-story .case-story-steps strong{color:#171719!important}
+.case-story .case-story-prototype{border-color:#E4E1DD!important}
+.case-story .case-story-prototype>summary{background:#F3F1EE!important;color:#171719!important}
+.case-story .case-dashboard,.case-story .case-small-note{background:#F3F1EE!important;border-color:#E4E1DD!important}
+.case-story .case-dash-metrics>div,.case-story .case-chart,.case-story .case-scenario{background:#FFF!important}
+.case-story .case-dash-top h3,.case-story .case-dash-metrics strong,
+.case-story .case-scenario .case-amount,.case-story .case-scenario dd{color:#171719!important}
+.case-story .case-bar-track{background:#F1EFEB!important}
+.case-story .case-bar-budget{background:#B8B5B1!important}
+.case-story .case-bar-forecast{background:#171719!important}
+.case-story .case-scenario input[type=range]{accent-color:#9E386B!important}
+.case-story .case-scenario dl div,.case-story .case-scenario .case-dash-insight{background:#F3F1EE!important}
+.case-story .case-story-footer{border-color:#E4E1DD!important}
+.case-story .case-story-footer>a{color:#9E386B!important}
+
+/* AI RECEIPTS · let tool categories and charts remain understandable */
+.receipts-showcase h1,.receipts-showcase h2,.receipts-showcase h3{color:#171719!important}
+.receipts-showcase .receipts-top{background:transparent!important}
+.receipts-showcase .receipts-method,
+.receipts-showcase .receipts-fineprint{border-color:#E4E1DD!important}
+.receipts-showcase .receipts-search input:focus-visible{outline-color:#9E386B!important}
+.receipts-showcase .receipts-filters button[aria-pressed=true]{border-color:#171719!important}
+.receipts-showcase .receipts-data-table th{color:#171719!important}
+
+/* SHARED CONTACT FOOTER · bold ink, not banking green */
+.studio-site-footer{background:#171719!important;color:#FFF!important}
+.studio-site-footer .studio-footer-intro h2{color:#FFF!important}
+.studio-site-footer .studio-footer-intro p{color:#D6D3D6!important}
+.studio-site-footer .studio-footer-col h3{color:#D5F34B!important}
+.studio-site-footer .studio-footer-foot{border-color:#454247!important;color:#BCB7BC!important}
+.studio-site-footer .studio-footer-actions .studio-footer-book{background:#D5F34B!important;color:#171719!important}
+.studio-site-footer .studio-footer-actions .studio-footer-book:hover{background:#FFF!important;color:#171719!important}
+.studio-site-footer .studio-footer-actions .studio-footer-email{color:#FFF!important}
+
+/* Shared neutral card surfaces; content and functionality untouched. */
+.studio-primary{background:#171719!important;color:#FFF!important}
+.studio-secondary{border-color:#9E386B!important;color:#9E386B!important}
