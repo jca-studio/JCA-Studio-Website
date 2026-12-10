@@ -627,3 +627,13 @@ body,.edition{background:var(--studio-cream)!important;color:var(--ink)!importan
 .edition .studio-feature-diagram-after strong{display:block;color:#FFF;font:750 clamp(17px,2.1vw,24px)/1.2 var(--sans);letter-spacing:-.035em}
 .edition .studio-feature-diagram-after span{display:block;color:#E4F2E2;font:500 11px/1.45 var(--sans);margin-top:5px}
 @media(max-width:650px){.edition .studio-work-gallery-heading h2{font-size:13px!important}.edition .studio-work-feature-diagram{min-height:235px}}
+
+
+/* Booking: restrained contact CTA; brand and navigation remain unchanged. */
+.studio-footer-actions{display:flex;align-items:center;flex-wrap:wrap;gap:11px 20px;margin-top:5px}
+.studio-site-footer .studio-footer-actions .studio-footer-book{display:inline-flex;align-items:center;justify-content:center;background:#D6F052;color:#18392E!important;padding:10px 17px;border-radius:999px;font:750 13px/1.45 var(--sans);text-decoration:none!important;white-space:nowrap}
+.studio-site-footer .studio-footer-actions .studio-footer-book:hover{background:#F6F8E8;color:#18392E!important}
+.studio-site-footer .studio-footer-actions .studio-footer-email{font:600 13px/1.45 var(--sans);text-decoration:underline!important;text-underline-offset:3px}
+.about-credentials .about-booking-link{margin-top:14px}
+.about-credentials .about-booking-link a{color:#24533A!important;font:750 14px/1.5 var(--sans);text-decoration:underline!important;text-underline-offset:4px}
+@media(max-width:440px){.studio-footer-actions{align-items:flex-start;flex-direction:column;gap:13px}}
