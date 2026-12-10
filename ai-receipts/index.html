@@ -88,6 +88,14 @@
 .receipts-journal .receipts-reading li{display:block!important}
 @media(max-width:850px){.receipts-method{grid-template-columns:1fr!important;gap:10px!important}}
 .receipts-top{padding-bottom:26px!important;margin-bottom:28px!important;border-bottom:1px solid #E5E1DC!important}
+/* Journal list: explicit block layout, no inherited list indentation. */
+.receipts-journal .receipts-reading{padding:0!important;margin:15px 0 0!important;list-style:none!important}
+.receipts-journal .receipts-reading li{display:flex!important;flex-direction:column;align-items:flex-start;gap:4px;padding:14px 0!important;margin:0!important}
+.receipts-journal .receipts-reading a{display:block!important;line-height:1.4!important}
+.receipts-journal .receipts-reading time{display:block!important;margin:0!important;color:#626269}
+.receipts-journal .receipt-journal-description{display:block;font:400 13px/1.5 var(--sans);color:#44464B}
+.receipts-showcase{padding-bottom:32px!important}
+@media(max-width:650px){.receipts-showcase{padding-bottom:24px!important}.receipts-journal .receipts-reading li{padding:12px 0!important}}
 </style></head>
 <body>
 <header class="mast"><div class="wrap mast-inner">
@@ -114,10 +122,10 @@
 <section class="receipts-journal" aria-labelledby="receipts-journal-title">
  <div><h2 id="receipts-journal-title">Receipts in the build journals</h2><p>Specific examples of what the tools contributed, alongside the decisions, testing, and tradeoffs.</p></div>
  <ul class="receipts-reading">
-  <li><a href="/journal/workout-challenge-bot/#bot-receipts-heading">Fitness &amp; Accountability Challenge Bot</a><time datetime="2026-11-18">Nov 18, 2026 · Development and supporting platforms</time></li>
-  <li><a href="/journal/clarkos-release/#launch-receipts-heading">Clarkos Is Ready.</a><time datetime="2026-11-18">Nov 18, 2026 · AI development, writing, and voice experiments</time></li>
-  <li><a href="/journal/six-weeks-already-playable/">I Gave Myself Six Weeks to Build an App.</a><time datetime="2026-11-05">Nov 5, 2026 · Prototyping and technical integration</time></li>
-  <li><a href="/journal/christmas-tradition/">Can AI Help Me Save a 30-Year-Old Christmas Tradition?</a><time datetime="2026-11-04">Nov 4, 2026 · Initial documented AI Receipts</time></li>
+  <li><a href="/journal/workout-challenge-bot/#bot-receipts-heading">Fitness &amp; Accountability Challenge Bot</a><time datetime="2026-11-18">Nov 18, 2026</time><span class="receipt-journal-description">Development and supporting platforms</span></li>
+  <li><a href="/journal/clarkos-release/#launch-receipts-heading">Clarkos Is Ready.</a><time datetime="2026-11-18">Nov 18, 2026</time><span class="receipt-journal-description">AI development, writing, and voice experiments</span></li>
+  <li><a href="/journal/six-weeks-already-playable/">I Gave Myself Six Weeks to Build an App.</a><time datetime="2026-11-05">Nov 5, 2026</time><span class="receipt-journal-description">Prototyping and technical integration</span></li>
+  <li><a href="/journal/christmas-tradition/">Can AI Help Me Save a 30-Year-Old Christmas Tradition?</a><time datetime="2026-11-04">Nov 4, 2026</time><span class="receipt-journal-description">Initial documented AI Receipts</span></li>
  </ul>
 </section>
 </main>
