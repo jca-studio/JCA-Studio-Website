@@ -852,3 +852,17 @@ body a:focus-visible,body button:focus-visible{outline-color:#9E386B!important}
  .edition .home-work-mini h3{font-size:19px}
  .edition .home-hero-actions{gap:15px}
 }
+
+/* Preview: restrained editorial details and About structure. */
+.studio-receipts:after{display:none!important;content:none!important}
+.studio-receipts{background:#F2F0ED!important;border:1px solid #E4E1DD!important;border-radius:12px!important}
+.studio-receipts:before{content:"TOOLS & TRANSPARENCY";display:block;font:750 10px/1.5 var(--sans);letter-spacing:.13em;color:#9E386B;margin-bottom:12px;padding-left:15px;border-left:3px solid #D5F34B}
+.about-page .about-services{margin:32px 0 28px;border-top:1px solid #E4E1DD;padding-top:25px}
+.about-page .about-services h2{font:750 clamp(26px,3vw,37px)/1.15 var(--sans);letter-spacing:-.045em;color:#171719;margin:0 0 11px}
+.about-page .about-services .dot{color:#9E386B}
+.about-page .about-services>p{font:400 16px/1.65 var(--sans);color:#565257;max-width:760px;margin:0 0 23px}
+.about-page .about-services-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(18px,2.5vw,33px)}
+.about-page .about-services-grid>div{padding-top:13px;border-top:2px solid #D5F34B}
+.about-page .about-services-grid h3{font:750 17px/1.28 var(--sans);letter-spacing:-.025em;color:#171719;margin:0 0 8px}
+.about-page .about-services-grid p{font:400 14px/1.6 var(--sans);color:#625F62;margin:0}
+@media(max-width:700px){.about-page .about-services-grid{grid-template-columns:1fr;gap:18px}.about-page .about-services{margin:25px 0}}
