@@ -238,6 +238,16 @@
 @media(max-width:650px){.edition .rd-grid,.edition .rd-side{display:block}.edition .rd-commello-art{aspect-ratio:1/1;padding:22px}.edition .rd-interface-front{left:9%;width:86%;height:46%}.edition .rd-interface-back{right:0;top:37%;width:50%}.edition .rd-art-wordmark{font-size:50px}.edition .rd-art-deck{font-size:14px}.edition .rd-side-card{margin-top:25px}.edition .rd-visual{aspect-ratio:1.6/1}.edition .rd-philosophy>div{grid-template-columns:1fr;gap:17px}.edition .rd-philosophy{padding-top:15px}.edition .rd-feature-copy{padding-top:16px}.edition .rd-feature-copy h3{font-size:32px}.edition .rd-more{display:grid;gap:15px}}
 @media(prefers-reduced-motion:reduce){.edition .rd-commello-art:hover .rd-interface-front{transition:none}}
 
+
+/* Review revision — the image is the destination; no decorative arrow links. */
+.edition .rd-feature-copy h3,.edition .rd-side-copy h3{color:#222}
+.edition .rd-visual:focus-visible,.edition .rd-commello-art:focus-visible{outline:3px solid #9E386B;outline-offset:5px}
+.edition .rd-commello-art{background:radial-gradient(circle at 85% 14%,#1f8a92,transparent 45%),linear-gradient(145deg,#0d3857 4%,#123e5c 48%,#136e78 100%)}
+.edition .rd-commello-provisional{position:absolute;left:5%;bottom:5%;z-index:6;background:#0c2d45dc;color:#e8f6f8;border:1px solid #ffffff45;border-radius:4px;font:600 10px/1.35 var(--sans);letter-spacing:.02em;padding:6px 9px}
+.edition .rd-clarkos-image{display:block;width:100%;height:100%;object-fit:cover;object-position:center;transition:transform .3s ease}
+.edition .rd-clarkos:hover .rd-clarkos-image{transform:scale(1.025)}
+.edition .rd-global-label{position:absolute;bottom:10%;left:6%;right:6%;z-index:2;color:#244447;font:600 clamp(11px,1.2vw,16px)/1.25 var(--sans)}
+@media(prefers-reduced-motion:reduce){.edition .rd-clarkos-image{transition:none}}
 </style>
 <link rel="stylesheet" href="/studio-theme.css"></head><body class="edition">
 <div class="wrap">
@@ -248,37 +258,34 @@
 <main>
 <section class="studio-home-hero studio-home-hero--editorial" aria-labelledby="home-headline"><div class="ed-intro"><h1 id="home-headline">Exploring the intersection of curiosity, creativity, and technology.</h1><p class="studio-home-subline">Finding better ways to solve problems, connect people, and build things that matter.</p></div></section>
 <section class="home-editorial-work home-redesign" id="recent-work" aria-labelledby="recent-work-title">
-<div class="home-editorial-heading"><h2 id="recent-work-title">Recent work<span class="dot">.</span></h2><a href="/journal/">Explore all projects ↗</a></div>
+<div class="home-editorial-heading"><h2 id="recent-work-title">Recent work<span class="dot">.</span></h2><a href="/journal/">Explore all projects</a></div>
 <div class="rd-grid">
 <article class="rd-feature">
-<a href="/projects/commello/" class="rd-commello-art" aria-label="Explore Commello">
+<a href="/projects/commello/" class="rd-commello-art" aria-label="Open the Commello project">
   <span class="rd-art-overline">A calmer way to run communications.</span>
-  <strong class="rd-art-wordmark">Commello<span>✳</span></strong>
+  <strong class="rd-art-wordmark">Commello</strong>
   <span class="rd-art-deck">The work, the context, the impact.<br>All in one place.</span>
   <div class="rd-orb rd-orb-one"></div><div class="rd-orb rd-orb-two"></div>
   <div class="rd-interface rd-interface-back" aria-hidden="true"><div class="rd-browser"><span></span><span></span><span></span></div><b>Planning calendar</b><div class="rd-calendar"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
   <div class="rd-interface rd-interface-front" aria-hidden="true">
-    <div class="rd-browser"><span></span><span></span><span></span><em>Commello / Workspace</em></div>
-    <div class="rd-dash-head"><b>Communications overview</b><small>All teams • Current cycle</small></div>
-    <div class="rd-stats"><div><small>Active plans</small><strong>12</strong><span>On track</span></div><div><small>Press inquiries</small><strong>05</strong><span>In progress</span></div><div><small>Coverage items</small><strong>28</strong><span>Tracked</span></div></div>
-    <div class="rd-dash-bottom"><div><small>Work across teams</small><div class="rd-bars"><i></i><i></i><i></i></div></div><div><small>Press inbox</small><div class="rd-inbox-line"></div><div class="rd-inbox-line"></div><div class="rd-inbox-line"></div></div></div>
+    <div class="rd-browser"><span></span><span></span><span></span><em>Commello / Concept</em></div>
+    <div class="rd-dash-head"><b>Communications work</b><small>Illustrative layout</small></div>
+    <div class="rd-dash-bottom"><div><small>Planning</small><div class="rd-bars"><i></i><i></i><i></i></div></div><div><small>Press inbox</small><div class="rd-inbox-line"></div><div class="rd-inbox-line"></div><div class="rd-inbox-line"></div></div></div>
   </div>
-  <span class="rd-chip rd-chip-one">Planning</span><span class="rd-chip rd-chip-two">Measurement</span>
+  <span class="rd-chip rd-chip-one">Planning</span><span class="rd-chip rd-chip-two">Measurement</span><span class="rd-commello-provisional">Illustrative concept · Real product screenshots pending</span>
 </a>
-<div class="rd-feature-copy"><span class="rd-eyebrow">01 / Featured product · In development</span><h3><a href="/projects/commello/">Commello <span aria-hidden="true">↗</span></a></h3><p>A communications and marketing operations platform. One source of truth for the work where communications and marketing meet.</p><a class="rd-text-link" href="/projects/commello/">Explore the project ↗</a></div>
+<div class="rd-feature-copy"><span class="rd-eyebrow">Featured product · In development</span><h3>Commello</h3><p>A communications and marketing operations platform. One source of truth for the work where communications and marketing meet.</p></div>
 </article>
 <div class="rd-side">
 <article class="rd-side-card">
-<a class="rd-visual rd-operating" href="/leadership/global-operating-model/" aria-label="Explore global operating model">
- <div class="rd-global-halo" aria-hidden="true"></div><div class="rd-global-globe" aria-hidden="true">◎</div><div class="rd-global-ring" aria-hidden="true"></div><span class="rd-visual-note">From fragmented planning to a connected model</span>
-</a><div class="rd-side-copy"><span class="rd-eyebrow">02 / Strategy &amp; operations</span><h3><a href="/leadership/global-operating-model/">Building a More Adaptive Global Operating Model ↗</a></h3></div></article>
+<a class="rd-visual rd-operating" href="/leadership/global-operating-model/" aria-label="Read Building a More Adaptive Global Operating Model">
+ <div class="rd-global-halo" aria-hidden="true"></div><div class="rd-global-globe" aria-hidden="true">◎</div><div class="rd-global-ring" aria-hidden="true"></div><span class="rd-visual-note">From regional trackers to one coordinated financial operating view</span><span class="rd-global-label">Budgets · Resources · Accountability</span>
+</a><div class="rd-side-copy"><span class="rd-eyebrow">Strategy &amp; operations · Transformation</span><h3>Building a More Adaptive Global Operating Model</h3></div></article>
 <article class="rd-side-card">
-<a class="rd-visual rd-clarkos" href="/journal/christmas-game/" aria-label="Explore Clarkos"><span class="rd-christmas-snow" aria-hidden="true">✳ &nbsp; ✧ &nbsp; ✳</span><span class="rd-clarkos-title">Clarkos</span><span class="rd-clarkos-subtitle">A CHRISTMAS PRICE-GUESSING GAME</span><span class="rd-dino" aria-hidden="true">🦖</span><span class="rd-present" aria-hidden="true">🎁</span></a>
-<div class="rd-side-copy"><span class="rd-eyebrow">03 / Family &amp; play</span><h3><a href="/journal/christmas-game/">Clarkos ↗</a></h3></div></article>
+<a class="rd-visual rd-clarkos" href="/journal/christmas-game/" aria-label="Open Clarkos"><img class="rd-clarkos-image" src="/assets/clarkos-feature-approved.webp" alt="Approved Clarkos Christmas game artwork" loading="lazy"></a>
+<div class="rd-side-copy"><span class="rd-eyebrow">Family game · AI-assisted build</span><h3>Clarkos</h3></div></article>
 </div></div>
-<div class="rd-more"><a href="/workout-challenge/">Workout &amp; accountability bot <span>Community build ↗</span></a><a href="/journal/">Explore all projects <span>View archive ↗</span></a></div>
 </section>
-<section class="rd-philosophy" aria-label="How I build"><p class="rd-philosophy-kicker">The studio approach</p><div><span>01 <strong>Build things people actually need.</strong></span><span>02 <strong>Build with communities, not just for them.</strong></span><span>03 <strong>Show what AI changes about building.</strong></span></div></section>
 <section class="studio-lower studio-lower--compact" aria-label="Latest writing and AI transparency">
  <section class="studio-writing" id="writing" aria-labelledby="writing-title">
   <h2 id="writing-title">Latest writing</h2>
