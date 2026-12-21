@@ -36,7 +36,15 @@
 .projects-editorial .archive-item--future .archive-item-title{color:#405847!important}
 .projects-editorial .archive-item--future .archive-item-summary{max-width:660px}
 @media(max-width:760px){.projects-editorial .archive-wrap{width:calc(100% - 40px)}.projects-editorial .archive-header{padding:38px 0 26px}.projects-editorial .archive-title{font-size:clamp(41px,8.5vw,55px)!important}.projects-editorial .archive-item{grid-template-columns:86px minmax(0,1fr);gap:15px;padding:25px 0}.projects-editorial .archive-thumb{width:86px;border-radius:7px}.projects-editorial .archive-item-title{font-size:clamp(20px,4.6vw,27px)!important}.projects-editorial .archive-item-summary{font-size:14px;line-height:1.56}.projects-editorial .archive-tags{font-size:9px;gap:3px 6px}.projects-editorial .archive-tags span+span:before{margin-right:6px}.projects-editorial .archive-concept{padding:7px;gap:5px}.projects-editorial .archive-concept .archive-mini-trackers{gap:3px}.projects-editorial .archive-concept .archive-mini-trackers span{font-size:7px;padding:5px 0}.projects-editorial .archive-concept .archive-mini-arrow{font-size:13px}.projects-editorial .archive-concept .archive-mini-result{font-size:8px;padding:5px 2px}.projects-editorial .archive-future span{font-size:28px}}
-</style><link rel="stylesheet" href="/studio-theme.css"></head><body><header class="mast"><div class="wrap mast-inner"><a href="/" class="logo" aria-label="JC/A Studio home"><span class="studio-wordmark">JC<span class="studio-slash">/</span>A <span class="studio-name">Studio</span></span></a><nav class="nav" aria-label="Main navigation"><a href="/journal/" aria-current="page">Projects</a><a href="/about/">About</a><a href="/contact/">Contact</a></nav></div></header><main class="projects-editorial">
+</style><link rel="stylesheet" href="/studio-theme.css"><style id="commello-archive-thumbnail">
+.archive-commello{background:#163a45!important;overflow:hidden;position:relative}
+.archive-commello-visual{display:block;position:absolute;inset:0;background:#163a45}
+.archive-commello-visual img{position:absolute;display:block;width:90%;height:50%;object-fit:cover;object-position:left top;border:2px solid #e1f1f1;border-radius:6px;box-shadow:0 8px 20px #06171ca6}
+.archive-commello-visual img:first-child{left:17%;top:10%;transform:rotate(-5deg)}
+.archive-commello-visual img:nth-child(2){left:-10%;top:42%;transform:rotate(6deg);width:67%}
+.archive-commello-visual img:nth-child(3){left:39%;top:45%;transform:rotate(-3deg);width:75%}
+.archive-commello-visual:after{content:"";position:absolute;inset:65% 0 0;background:linear-gradient(transparent,#10252e)}
+</style></head><body><header class="mast"><div class="wrap mast-inner"><a href="/" class="logo" aria-label="JC/A Studio home"><span class="studio-wordmark">JC<span class="studio-slash">/</span>A <span class="studio-name">Studio</span></span></a><nav class="nav" aria-label="Main navigation"><a href="/journal/" aria-current="page">Projects</a><a href="/about/">About</a><a href="/contact/">Contact</a></nav></div></header><main class="projects-editorial">
 <header class="archive-wrap archive-header">
 <p class="archive-eyebrow">Projects &amp; journal</p>
 <h1 class="archive-title">Ideas into action<span>.</span></h1>
@@ -44,6 +52,13 @@
 </header>
 <section class="archive-wrap archive-list" aria-label="Work and writing">
 <div class="archive-rail"><span>All work &amp; writing</span><span>Selected projects</span></div>
+<article class="archive-item">
+<a class="archive-thumb archive-commello" href="/projects/commello/" aria-label="Explore Commello, communications and marketing operations platform"><span class="archive-commello-visual" aria-hidden="true"><img src="/assets/commello-home-calendar.svg" alt="" loading="lazy"><img src="/assets/commello-home-comms.svg" alt="" loading="lazy"><img src="/assets/commello-home-marketing.svg" alt="" loading="lazy"></span></a>
+<div class="archive-item-body"><p class="archive-tags"><span>Product build</span><span>Communications &amp; marketing</span><span>Operations</span></p>
+<h2 class="archive-item-title"><a href="/projects/commello/">Commello</a></h2>
+<p class="archive-item-summary">A shared roadmap and source of truth where communications and marketing coordinate the work and give leadership one view of the brand.</p>
+<a class="archive-item-link" href="/projects/commello/">Explore Commello</a></div>
+</article>
 <article class="archive-item">
 <a class="archive-thumb archive-concept" href="/leadership/global-operating-model/" aria-label="Read Building a More Adaptive Global Operating Model"><span class="archive-mini-trackers"><span>US</span><span>EMEA</span><span>APAC</span><span>LATAM</span></span><span class="archive-mini-arrow" aria-hidden="true">↓</span><span class="archive-mini-result">Shared view</span></a>
 <div class="archive-item-body"><p class="archive-tags"><span>Operations</span><span>Transformation</span><span>AI reporting</span></p>
