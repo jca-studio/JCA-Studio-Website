@@ -217,6 +217,17 @@
 .edition .studio-approach-link{display:inline-flex;align-items:center;gap:9px;margin-top:20px;font:750 14px/1.4 var(--sans);color:#204B3A;text-decoration:underline;text-underline-offset:5px}
 .edition .studio-approach-link:hover{color:#8B1744}
 @media(max-width:650px){.edition .studio-approach-link{margin-top:16px}.edition .studio-home-hero .ed-intro .studio-home-credentials{font-size:15px!important}}
+
+/* Compact editorial hero: intentional two-line headline at desktop widths. */
+.edition .studio-home-hero{margin-top:0!important;margin-bottom:0!important}
+.edition .studio-home-hero .ed-intro{padding:32px 0 30px!important}
+.edition .studio-home-hero .ed-intro h1{max-width:1200px!important;font-size:clamp(34px,4.05vw,63px)!important;line-height:1.12!important;letter-spacing:-.055em!important}
+.edition .studio-headline-line{display:block;white-space:nowrap}
+.edition .studio-home-hero .ed-intro .studio-home-subline{max-width:750px!important;margin:18px 0 0!important;font-size:clamp(16px,1.35vw,19px)!important}
+.edition .studio-approach-link{margin-top:15px}
+.edition .jca-new-work{margin-top:0!important}
+@media(max-width:900px){.edition .studio-home-hero .ed-intro{padding:27px 0 23px!important}.edition .studio-headline-line{white-space:normal}.edition .studio-home-hero .ed-intro h1{font-size:clamp(34px,5.5vw,49px)!important}}
+@media(max-width:650px){.edition .studio-home-hero .ed-intro{padding:20px 0 22px!important}.edition .studio-home-hero .ed-intro h1{font-size:clamp(31px,7vw,44px)!important}.edition .studio-home-hero .ed-intro .studio-home-subline{margin-top:14px!important}.edition .studio-approach-link{margin-top:13px}}
 </style>
 <link rel="stylesheet" href="/studio-theme.css"><style id="jca-recent-work-tiles">
 .edition .jca-new-work{padding:0 0 48px}
@@ -277,7 +288,7 @@
 <nav class="ed-nav" aria-label="Main navigation"><a href="/journal/">Projects</a><a href="/about/">About</a><a class="studio-pill-link" href="/contact/">Contact</a></nav>
 </header>
 <main>
-<section class="studio-home-hero studio-home-hero--editorial" aria-labelledby="home-headline"><div class="ed-intro"><p class="studio-positioning-line">Strategy &amp; Operations · Business Transformation · Practical AI</p><h1 id="home-headline">Solving complex problems. Building better ways of working.</h1><p class="studio-home-subline">I help organizations turn strategy into execution by solving operational challenges, building effective teams and systems, and finding practical ways to work better.</p><p class="studio-home-credentials">My approach draws on experience across the U.S. Air Force, Edelman, Google and Airbnb, combining strategic thinking, operational leadership and hands-on building.</p><a class="studio-approach-link" href="/about/">Explore my approach <span aria-hidden="true">↗</span></a></div></section>
+<section class="studio-home-hero studio-home-hero--editorial" aria-labelledby="home-headline"><div class="ed-intro"><h1 id="home-headline"><span class="studio-headline-line">Solving complex problems.</span><span class="studio-headline-line">Building better ways of working.</span></h1><p class="studio-home-subline">I help organizations turn strategy into execution by solving operational challenges, building effective teams and systems, and finding practical ways to work better.</p><a class="studio-approach-link" href="/about/">Explore my approach</a></div></section>
 <section class="jca-new-work" id="recent-work" aria-labelledby="recent-work-title">
 <div class="jca-new-work-heading"><h2 id="recent-work-title">Recent work<span class="dot">.</span></h2><a href="/journal/">Explore all work</a></div>
 <div class="jca-work-grid">
